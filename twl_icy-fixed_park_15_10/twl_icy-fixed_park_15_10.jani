@@ -13844,6 +13844,32 @@
   ],
   "jani-version": 1,
   "name": "twl_icy-fixed_park_15_10",
+  "policy": {
+    "inputs": [
+      "location_load_0",
+      "location_load_1",
+      "location_load_2",
+      "location_load_3",
+      "location_load_4",
+      "location_load_5",
+      "location_load_6",
+      "location_load_7",
+      "location_load_8",
+      "location_load_9",
+      "truck_0",
+      "truck_load_0",
+      "truck_vel_0",
+      "parked_0"
+    ],
+    "labels": [
+      "pick_up_truck_0",
+      "drop_truck_0",
+      "acc_truck_0",
+      "dec_truck_0",
+      "move_truck_0",
+      "park_truck_0"
+    ]
+  },
   "properties": [
     {
       "expression": {
@@ -13959,20 +13985,28 @@
           "exp": {
             "left": {
               "left": {
-                "left": 0,
-                "op": "≤",
-                "right": "aux_vel"
+                "left": {
+                  "left": 0,
+                  "op": "≤",
+                  "right": "aux_vel"
+                },
+                "op": "∧",
+                "right": {
+                  "left": "truck_vel_0",
+                  "op": "=",
+                  "right": 0
+                }
               },
               "op": "∧",
               "right": {
                 "left": {
-                  "left": "truck_vel_0",
+                  "left": "parked_0",
                   "op": "=",
                   "right": 0
                 },
                 "op": "∧",
                 "right": {
-                  "left": "parked_0",
+                  "left": "truck_0",
                   "op": "=",
                   "right": 0
                 }
@@ -13982,12 +14016,6 @@
             "right": {
               "left": {
                 "left": {
-                  "left": "truck_0",
-                  "op": "=",
-                  "right": 0
-                },
-                "op": "∧",
-                "right": {
                   "left": 15,
                   "op": "=",
                   "right": {
@@ -14031,6 +14059,12 @@
                       }
                     }
                   }
+                },
+                "op": "∧",
+                "right": {
+                  "left": "truck_0",
+                  "op": "=",
+                  "right": 0
                 }
               },
               "op": "∧",
@@ -14059,7 +14093,7 @@
           "op": "state-condition"
         }
       },
-      "name": "twl_icy-fixed_park_15_10_embedded_0"
+      "name": "twl_icy-fixed_park_15_10_external_0"
     }
   ],
   "system": {

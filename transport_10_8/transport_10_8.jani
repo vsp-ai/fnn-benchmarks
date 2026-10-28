@@ -1218,6 +1218,26 @@
     ],
     "jani-version": 1,
     "name": "transport_10_8",
+    "policy": {
+        "inputs": [
+            "location_load_0",
+            "location_load_1",
+            "location_load_2",
+            "location_load_3",
+            "location_load_4",
+            "location_load_5",
+            "location_load_6",
+            "location_load_7",
+            "truck_0",
+            "truck_load_0"
+        ],
+        "labels": [
+            "pick_up_truck_0",
+            "drop_truck_0",
+            "drive_forward",
+            "drive_backward"
+        ]
+    },
     "properties": [
         {
             "expression": {
@@ -1317,9 +1337,9 @@
                     "exp": {
                         "left": {
                             "left": {
-                                "left": 0,
-                                "op": "≤",
-                                "right": "last_capacity_diff"
+                                "left": "last_capacity_diff",
+                                "op": "=",
+                                "right": 0
                             },
                             "op": "∧",
                             "right": {
@@ -1385,7 +1405,7 @@
                     "op": "state-condition"
                 }
             },
-            "name": "transport_10_8-safety"
+            "name": "pa_model-transport_10_8_prop-compact_starts_no_predicates"
         }
     ],
     "system": {

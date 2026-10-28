@@ -9123,6 +9123,35 @@
   ],
   "jani-version": 1,
   "name": "5-blocks",
+  "policy": {
+    "inputs": [
+      "hand-empty",
+      "table-counter",
+      "block_0",
+      "block_1",
+      "block_2",
+      "block_3",
+      "block_4",
+      "clear_0",
+      "clear_1",
+      "clear_2",
+      "clear_3",
+      "clear_4",
+      "cost_block_0",
+      "cost_block_1",
+      "cost_block_2",
+      "cost_block_3",
+      "cost_block_4"
+    ],
+    "labels": [
+      "choose_table",
+      "choose_block_0",
+      "choose_block_1",
+      "choose_block_2",
+      "choose_block_3",
+      "choose_block_4"
+    ]
+  },
   "properties": [
     {
       "expression": {
@@ -12224,7 +12253,7 @@
                     "op": "∧",
                     "right": {
                       "left": "cost_block_0",
-                      "op": "=",
+                      "op": "≤",
                       "right": 0
                     }
                   }
@@ -12237,13 +12266,13 @@
                 "left": {
                   "left": {
                     "left": "cost_block_1",
-                    "op": "=",
+                    "op": "≤",
                     "right": 0
                   },
                   "op": "∧",
                   "right": {
                     "left": "cost_block_2",
-                    "op": "=",
+                    "op": "≤",
                     "right": 0
                   }
                 },
@@ -12251,14 +12280,14 @@
                 "right": {
                   "left": {
                     "left": "cost_block_3",
-                    "op": "=",
+                    "op": "≤",
                     "right": 0
                   },
                   "op": "∧",
                   "right": {
                     "left": {
                       "left": "cost_block_4",
-                      "op": "=",
+                      "op": "≤",
                       "right": 0
                     },
                     "op": "∧",
@@ -12408,7 +12437,7 @@
           "op": "state-condition"
         }
       },
-      "name": "5-blocks-safety"
+      "name": "compact-property"
     }
   ],
   "system": {

@@ -10319,6 +10319,28 @@
   ],
   "jani-version": 1,
   "name": "twl_icy-fixed_nop_10_8",
+  "policy": {
+    "inputs": [
+      "location_load_0",
+      "location_load_1",
+      "location_load_2",
+      "location_load_3",
+      "location_load_4",
+      "location_load_5",
+      "location_load_6",
+      "location_load_7",
+      "truck_0",
+      "truck_load_0",
+      "truck_vel_0"
+    ],
+    "labels": [
+      "pick_up_truck_0",
+      "drop_truck_0",
+      "acc_truck_0",
+      "dec_truck_0",
+      "move_truck_0"
+    ]
+  },
   "properties": [
     {
       "expression": {
@@ -10440,33 +10462,35 @@
             "op": "∧",
             "right": {
               "left": {
-                "left": 10,
-                "op": "=",
-                "right": {
-                  "left": "location_load_0",
-                  "op": "+",
+                "left": {
+                  "left": 10,
+                  "op": "=",
                   "right": {
-                    "left": "location_load_1",
+                    "left": "location_load_0",
                     "op": "+",
                     "right": {
-                      "left": "location_load_2",
+                      "left": "location_load_1",
                       "op": "+",
                       "right": {
-                        "left": "location_load_3",
+                        "left": "location_load_2",
                         "op": "+",
                         "right": {
-                          "left": "location_load_4",
+                          "left": "location_load_3",
                           "op": "+",
                           "right": {
-                            "left": "location_load_5",
+                            "left": "location_load_4",
                             "op": "+",
                             "right": {
-                              "left": "location_load_6",
+                              "left": "location_load_5",
                               "op": "+",
                               "right": {
-                                "left": "location_load_7",
+                                "left": "location_load_6",
                                 "op": "+",
-                                "right": "truck_load_0"
+                                "right": {
+                                  "left": "location_load_7",
+                                  "op": "+",
+                                  "right": "truck_load_0"
+                                }
                               }
                             }
                           }
@@ -10474,6 +10498,12 @@
                       }
                     }
                   }
+                },
+                "op": "∧",
+                "right": {
+                  "left": "truck_0",
+                  "op": "=",
+                  "right": 0
                 }
               },
               "op": "∧",
@@ -10502,7 +10532,7 @@
           "op": "state-condition"
         }
       },
-      "name": "twl_icy-fixed_nop_10_8_embedded_0"
+      "name": "twl_icy-fixed_nop_10_8_external_0"
     }
   ],
   "system": {

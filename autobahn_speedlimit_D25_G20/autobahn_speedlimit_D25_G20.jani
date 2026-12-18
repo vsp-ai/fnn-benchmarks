@@ -1,0 +1,3818 @@
+{
+ "actions": [
+  {
+   "name": "accelerate"
+  },
+  {
+   "name": "decelerate"
+  },
+  {
+   "name": "keep"
+  }
+ ],
+ "automata": [
+  {
+   "edges": [
+    {
+     "action": "accelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -1
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.999
+       }
+      },
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": 4
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.001
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": 1
+            },
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "accelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "-",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": 1
+            },
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": 0,
+        "op": "<",
+        "right": "next_limit_distance"
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "accelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -11
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": 1
+            },
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": 0
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "accelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "+",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": 1
+            },
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "<",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "accelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -1
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.999
+       }
+      },
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": 4
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.001
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": 1
+            },
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "accelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "-",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": 1
+            },
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": 0,
+        "op": "<",
+        "right": "next_limit_distance"
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "accelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -11
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": 1
+            },
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": 0
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "accelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "+",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": 1
+            },
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "<",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "decelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -1
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.999
+       }
+      },
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": 4
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.001
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": 0,
+            "op": "≤",
+            "right": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": -1
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "decelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "-",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": 0,
+            "op": "≤",
+            "right": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": -1
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": 0,
+        "op": "<",
+        "right": "next_limit_distance"
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "decelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -11
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": 0,
+            "op": "≤",
+            "right": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": -1
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": 0
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "decelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "+",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": 0,
+            "op": "≤",
+            "right": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": -1
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "<",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "decelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -1
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.999
+       }
+      },
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": 4
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.001
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": 0,
+            "op": "≤",
+            "right": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": -1
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "decelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "-",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": 0,
+            "op": "≤",
+            "right": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": -1
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": 0,
+        "op": "<",
+        "right": "next_limit_distance"
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "decelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -11
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": 0,
+            "op": "≤",
+            "right": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": -1
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": 0
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "decelerate",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": {
+          "left": "ego_velocity",
+          "op": "+",
+          "right": -1
+         }
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "+",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": 0,
+            "op": "≤",
+            "right": {
+             "left": "ego_velocity",
+             "op": "+",
+             "right": -1
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "<",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "keep",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -1
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.999
+       }
+      },
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": 4
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.001
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": "ego_velocity",
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "keep",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "-",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": "ego_velocity",
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": 0,
+        "op": "<",
+        "right": "next_limit_distance"
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "keep",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -11
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": "ego_velocity",
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": 0
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "keep",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "close_steps",
+         "value": {
+          "left": "close_steps",
+          "op": "+",
+          "right": 1
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "+",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": "ego_velocity",
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         },
+         "op": "≤",
+         "right": 13
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "<",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "keep",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -1
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.999
+       }
+      },
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": 4
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 0.001
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": "ego_velocity",
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "keep",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "-",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": "ego_velocity",
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": 0,
+        "op": "<",
+        "right": "next_limit_distance"
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "keep",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": -11
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": "ego_velocity",
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "=",
+        "right": 0
+       }
+      }
+     },
+     "location": "loc_0"
+    },
+    {
+     "action": "keep",
+     "destinations": [
+      {
+       "assignments": [
+        {
+         "ref": "ego_velocity",
+         "value": "ego_velocity"
+        },
+        {
+         "ref": "lead_position",
+         "value": {
+          "left": "lead_position",
+          "op": "+",
+          "right": 3
+         }
+        },
+        {
+         "ref": "ego_position",
+         "value": {
+          "left": "ego_position",
+          "op": "+",
+          "right": "ego_velocity"
+         }
+        },
+        {
+         "ref": "episode",
+         "value": {
+          "else": "episode",
+          "if": "count-episode",
+          "op": "ite",
+          "then": {
+           "left": "episode",
+           "op": "+",
+           "right": 1
+          }
+         }
+        },
+        {
+         "ref": "next_limit_distance",
+         "value": {
+          "left": "next_limit_distance",
+          "op": "+",
+          "right": 1
+         }
+        }
+       ],
+       "location": "loc_0",
+       "probability": {
+        "exp": 1
+       }
+      }
+     ],
+     "guard": {
+      "exp": {
+       "left": {
+        "left": {
+         "left": {
+          "left": {
+           "left": "lead_position",
+           "op": "+",
+           "right": 3
+          },
+          "op": "≤",
+          "right": 98
+         },
+         "op": "∧",
+         "right": {
+          "left": {
+           "left": {
+            "left": "ego_position",
+            "op": "+",
+            "right": "ego_velocity"
+           },
+           "op": "≤",
+           "right": 98
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": "ego_velocity",
+            "op": "≤",
+            "right": 8
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "<",
+             "right": "episodes-ub"
+            }
+           }
+          }
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": 13,
+         "op": "<",
+         "right": {
+          "left": "lead_position",
+          "op": "-",
+          "right": "ego_position"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": "next_limit_distance",
+        "op": "<",
+        "right": -1
+       }
+      }
+     },
+     "location": "loc_0"
+    }
+   ],
+   "initial-locations": [
+    "loc_0"
+   ],
+   "locations": [
+    {
+     "name": "loc_0"
+    }
+   ],
+   "name": "automaton_0"
+  }
+ ],
+ "constants": [
+  {
+   "name": "stalling-as-unsafe",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "terminal-at-unsafe",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "terminal-at-goal",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "safe-start",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "non-goal-start",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "safe-goal",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "non-goal-unsafe",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "safe-until-goal",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "non-goal-until-unsafe",
+   "type": "bool",
+   "value": false
+  },
+  {
+   "name": "count-episode",
+   "type": "bool",
+   "value": true
+  },
+  {
+   "name": "episodes-ub",
+   "type": "int",
+   "value": 25
+  },
+  {
+   "name": "episodes-goal",
+   "type": "int",
+   "value": 20
+  }
+ ],
+ "jani-version": 1,
+ "name": "jani-model",
+ "policy": {
+  "inputs": [
+   "lead_position",
+   "ego_position",
+   "ego_velocity",
+   "next_limit_distance"
+  ],
+  "labels": [
+   "accelerate",
+   "decelerate",
+   "keep"
+  ]
+ },
+ "properties": [
+  {
+   "expression": {
+    "objective": {
+     "goal": {
+      "exp": {
+       "left": {
+        "left": {
+         "exp": "safe-goal",
+         "op": "¬"
+        },
+        "op": "∨",
+        "right": {
+         "left": {
+          "left": "ego_position",
+          "op": "<",
+          "right": "lead_position"
+         },
+         "op": "∧",
+         "right": {
+          "exp": {
+           "left": {
+            "left": "next_limit_distance",
+            "op": "<",
+            "right": -1
+           },
+           "op": "∧",
+           "right": {
+            "left": 2,
+            "op": "<",
+            "right": "ego_velocity"
+           }
+          },
+          "op": "¬"
+         }
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": 20,
+        "op": "≤",
+        "right": "close_steps"
+       }
+      },
+      "op": "state-condition"
+     },
+     "op": "objective"
+    },
+    "op": "PA",
+    "reach": {
+     "exp": {
+      "left": {
+       "left": {
+        "exp": "non-goal-unsafe",
+        "op": "¬"
+       },
+       "op": "∨",
+       "right": {
+        "left": "close_steps",
+        "op": "<",
+        "right": 20
+       }
+      },
+      "op": "∧",
+      "right": {
+       "left": {
+        "left": "lead_position",
+        "op": "≤",
+        "right": "ego_position"
+       },
+       "op": "∨",
+       "right": {
+        "left": {
+         "left": "next_limit_distance",
+         "op": "<",
+         "right": -1
+        },
+        "op": "∧",
+        "right": {
+         "left": 2,
+         "op": "<",
+         "right": "ego_velocity"
+        }
+       }
+      }
+     },
+     "op": "state-condition"
+    },
+    "start": {
+     "exp": {
+      "left": {
+       "left": {
+        "exp": "safe-start",
+        "op": "¬"
+       },
+       "op": "∨",
+       "right": {
+        "left": {
+         "left": "ego_position",
+         "op": "<",
+         "right": "lead_position"
+        },
+        "op": "∧",
+        "right": {
+         "exp": {
+          "left": {
+           "left": "next_limit_distance",
+           "op": "<",
+           "right": -1
+          },
+          "op": "∧",
+          "right": {
+           "left": 2,
+           "op": "<",
+           "right": "ego_velocity"
+          }
+         },
+         "op": "¬"
+        }
+       }
+      },
+      "op": "∧",
+      "right": {
+       "left": {
+        "left": {
+         "exp": "non-goal-start",
+         "op": "¬"
+        },
+        "op": "∨",
+        "right": {
+         "left": 20,
+         "op": "≤",
+         "right": "close_steps"
+        }
+       },
+       "op": "∧",
+       "right": {
+        "left": {
+         "left": {
+          "left": {
+           "left": {
+            "left": {
+             "exp": "count-episode",
+             "op": "¬"
+            },
+            "op": "∨",
+            "right": {
+             "left": "episode",
+             "op": "=",
+             "right": 0
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "left": 11,
+             "op": "≤",
+             "right": "lead_position"
+            },
+            "op": "∧",
+            "right": {
+             "left": "lead_position",
+             "op": "≤",
+             "right": 13
+            }
+           }
+          },
+          "op": "∧",
+          "right": {
+           "left": {
+            "left": {
+             "left": 5,
+             "op": "≤",
+             "right": "ego_position"
+            },
+            "op": "∧",
+            "right": {
+             "left": "ego_position",
+             "op": "<",
+             "right": 9
+            }
+           },
+           "op": "∧",
+           "right": {
+            "left": {
+             "left": 3,
+             "op": "≤",
+             "right": "ego_velocity"
+            },
+            "op": "∧",
+            "right": {
+             "left": "ego_velocity",
+             "op": "≤",
+             "right": 4
+            }
+           }
+          }
+         },
+         "op": "∧",
+         "right": {
+          "left": "close_steps",
+          "op": "=",
+          "right": 0
+         }
+        },
+        "op": "∧",
+        "right": {
+         "left": "next_limit_distance",
+         "op": "=",
+         "right": -1
+        }
+       }
+      }
+     },
+     "locations": [
+      {
+       "automaton": "automaton_0",
+       "index": 0,
+       "location": "loc_0"
+      }
+     ],
+     "op": "state-condition"
+    }
+   },
+   "name": "pa_0"
+  }
+ ],
+ "system": {
+  "elements": [
+   {
+    "automaton": "automaton_0"
+   }
+  ],
+  "syncs": [
+   {
+    "result": "accelerate",
+    "synchronise": [
+     "accelerate"
+    ]
+   },
+   {
+    "result": "decelerate",
+    "synchronise": [
+     "decelerate"
+    ]
+   },
+   {
+    "result": "keep",
+    "synchronise": [
+     "keep"
+    ]
+   }
+  ]
+ },
+ "type": "mdp",
+ "variables": [
+  {
+   "initial-value": 0,
+   "name": "episode",
+   "type": {
+    "base": "int",
+    "kind": "bounded",
+    "lower-bound": 0,
+    "upper-bound": "episodes-ub"
+   },
+   "comment": "kind:numerical"
+  },
+  {
+   "initial-value": 11,
+   "name": "lead_position",
+   "type": {
+    "base": "int",
+    "kind": "bounded",
+    "lower-bound": 0,
+    "upper-bound": 98
+   },
+   "comment": "kind:numerical"
+  },
+  {
+   "initial-value": 5,
+   "name": "ego_position",
+   "type": {
+    "base": "int",
+    "kind": "bounded",
+    "lower-bound": 0,
+    "upper-bound": 98
+   },
+   "comment": "kind:numerical"
+  },
+  {
+   "initial-value": 3,
+   "name": "ego_velocity",
+   "type": {
+    "base": "int",
+    "kind": "bounded",
+    "lower-bound": 0,
+    "upper-bound": 8
+   },
+   "comment": "kind:numerical"
+  },
+  {
+   "initial-value": 0,
+   "name": "close_steps",
+   "type": {
+    "base": "int",
+    "kind": "bounded",
+    "lower-bound": 0,
+    "upper-bound": "episodes-ub"
+   },
+   "comment": "kind:numerical"
+  },
+  {
+   "initial-value": -1,
+   "name": "next_limit_distance",
+   "type": {
+    "base": "int",
+    "kind": "bounded",
+    "lower-bound": -11,
+    "upper-bound": 4
+   },
+   "comment": "kind:numerical"
+  }
+ ]
+}

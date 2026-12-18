@@ -1,0 +1,2421 @@
+{
+ "atoms": {
+  "type": "onehot",
+  "len": 48,
+  "content": [
+   "hand-empty eq 0",
+   "hand-empty eq 1",
+   "table-counter eq 0",
+   "table-counter eq 1",
+   "table-counter eq 2",
+   "table-counter eq 3",
+   "table-counter eq 4",
+   "table-counter eq 5",
+   "block_0 eq 0",
+   "block_0 eq 1",
+   "block_0 eq 2",
+   "block_0 eq 3",
+   "block_0 eq 4",
+   "block_0 eq 5",
+   "block_1 eq 0",
+   "block_1 eq 1",
+   "block_1 eq 2",
+   "block_1 eq 3",
+   "block_1 eq 4",
+   "block_1 eq 5",
+   "block_2 eq 0",
+   "block_2 eq 1",
+   "block_2 eq 2",
+   "block_2 eq 3",
+   "block_2 eq 4",
+   "block_2 eq 5",
+   "block_3 eq 0",
+   "block_3 eq 1",
+   "block_3 eq 2",
+   "block_3 eq 3",
+   "block_3 eq 4",
+   "block_3 eq 5",
+   "block_4 eq 0",
+   "block_4 eq 1",
+   "block_4 eq 2",
+   "block_4 eq 3",
+   "block_4 eq 4",
+   "block_4 eq 5",
+   "clear_0 eq 0",
+   "clear_0 eq 1",
+   "clear_1 eq 0",
+   "clear_1 eq 1",
+   "clear_2 eq 0",
+   "clear_2 eq 1",
+   "clear_3 eq 0",
+   "clear_3 eq 1",
+   "clear_4 eq 0",
+   "clear_4 eq 1"
+  ]
+ },
+ "rules": {
+  "L1_0": {
+   "AND": [
+    "block_4 eq 1"
+   ]
+  },
+  "L1_1": {
+   "OR": [
+    "table-counter eq 3",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_3 eq 0",
+    "block_3 eq 3",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_2": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 1",
+    "table-counter eq 3",
+    "block_0 eq 0",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 1",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_3": {
+   "OR": [
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 0",
+    "block_4 eq 4",
+    "clear_0 eq 1",
+    "clear_3 eq 1",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_4": {
+   "OR": [
+    "table-counter eq 5",
+    "block_3 eq 2",
+    "block_3 eq 3",
+    "block_3 eq 4"
+   ]
+  },
+  "L1_5": {
+   "OR": [
+    "table-counter eq 3",
+    "table-counter eq 4",
+    "block_0 eq 1",
+    "block_0 eq 2",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_1 eq 0",
+    "clear_2 eq 1",
+    "clear_3 eq 1",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_6": {
+   "OR": [
+    "block_1 eq 3",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "clear_1 eq 1"
+   ]
+  },
+  "L1_7": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 1",
+    "block_0 eq 0",
+    "block_1 eq 0",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 0",
+    "block_3 eq 3",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_8": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 4",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 5",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_9": {
+   "OR": [
+    "hand-empty eq 0",
+    "block_0 eq 0",
+    "block_0 eq 1",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 1",
+    "block_4 eq 0",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_10": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_3 eq 3"
+   ]
+  },
+  "L1_11": {
+   "OR": [
+    "table-counter eq 5"
+   ]
+  },
+  "L1_12": {
+   "OR": [
+    "block_0 eq 2",
+    "block_1 eq 1",
+    "block_3 eq 5"
+   ]
+  },
+  "L1_13": {
+   "OR": [
+    "table-counter eq 5",
+    "block_1 eq 1",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_3 eq 1",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_14": {
+   "OR": [
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_3 eq 2",
+    "block_3 eq 3",
+    "block_3 eq 4",
+    "clear_2 eq 0"
+   ]
+  },
+  "L1_15": {
+   "OR": [
+    "hand-empty eq 0",
+    "block_0 eq 0",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 2",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 4",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_3 eq 5",
+    "block_4 eq 4",
+    "clear_0 eq 0",
+    "clear_2 eq 1",
+    "clear_3 eq 0"
+   ]
+  },
+  "L1_16": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 0",
+    "block_0 eq 1",
+    "block_1 eq 2",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "clear_0 eq 0",
+    "clear_1 eq 1"
+   ]
+  },
+  "L1_17": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 0",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_3 eq 0",
+    "clear_4 eq 0"
+   ]
+  },
+  "L1_18": {
+   "OR": [
+    "block_3 eq 0",
+    "block_3 eq 2"
+   ]
+  },
+  "L1_19": {
+   "OR": [
+    "block_0 eq 0",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 2",
+    "block_3 eq 3",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_20": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 4",
+    "block_0 eq 0",
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 1",
+    "block_1 eq 3",
+    "block_2 eq 5"
+   ]
+  },
+  "L1_21": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 4",
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 1",
+    "block_1 eq 4",
+    "block_2 eq 1",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_22": {
+   "OR": [
+    "table-counter eq 2",
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_2 eq 3",
+    "block_3 eq 2",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_23": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 3",
+    "clear_3 eq 0"
+   ]
+  },
+  "L1_24": {
+   "OR": [
+    "table-counter eq 3",
+    "table-counter eq 4",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 5",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_25": {
+   "OR": [
+    "table-counter eq 4",
+    "block_0 eq 2",
+    "block_1 eq 1",
+    "block_3 eq 0",
+    "block_3 eq 2",
+    "clear_1 eq 1"
+   ]
+  },
+  "L1_26": {
+   "OR": [
+    "block_0 eq 2",
+    "block_2 eq 1",
+    "block_3 eq 2",
+    "block_4 eq 4",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_27": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 1",
+    "block_2 eq 1",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_0 eq 1"
+   ]
+  },
+  "L1_28": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 5",
+    "block_2 eq 4",
+    "block_3 eq 5"
+   ]
+  },
+  "L1_29": {
+   "OR": [
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 1",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 4",
+    "block_3 eq 0",
+    "clear_1 eq 1",
+    "clear_3 eq 0"
+   ]
+  },
+  "L1_30": {
+   "OR": [
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 0",
+    "block_3 eq 2",
+    "block_3 eq 3",
+    "clear_1 eq 1"
+   ]
+  },
+  "L1_31": {
+   "OR": [
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 1",
+    "block_4 eq 4",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_32": {
+   "OR": [
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_1 eq 1",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 5",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "clear_1 eq 1"
+   ]
+  },
+  "L1_33": {
+   "OR": [
+    "block_0 eq 0",
+    "block_0 eq 1",
+    "block_1 eq 2",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "clear_0 eq 0"
+   ]
+  },
+  "L1_34": {
+   "OR": [
+    "table-counter eq 3",
+    "block_1 eq 3",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 0",
+    "block_3 eq 3",
+    "block_3 eq 5"
+   ]
+  },
+  "L1_35": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "clear_1 eq 1",
+    "clear_4 eq 0"
+   ]
+  },
+  "L1_36": {
+   "OR": [
+    "table-counter eq 2",
+    "table-counter eq 4",
+    "block_1 eq 0",
+    "block_2 eq 4"
+   ]
+  },
+  "L1_37": {
+   "OR": [
+    "table-counter eq 5",
+    "block_2 eq 0",
+    "block_3 eq 2",
+    "block_3 eq 3"
+   ]
+  },
+  "L1_38": {
+   "OR": [
+    "table-counter eq 5",
+    "block_0 eq 2",
+    "block_3 eq 2",
+    "block_3 eq 4"
+   ]
+  },
+  "L1_39": {
+   "OR": [
+    "table-counter eq 5",
+    "block_0 eq 0",
+    "block_1 eq 4",
+    "block_2 eq 4",
+    "block_3 eq 1",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_40": {
+   "OR": [
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_41": {
+   "OR": [
+    "table-counter eq 4",
+    "block_0 eq 1",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 2",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 1",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_42": {
+   "OR": [
+    "table-counter eq 3",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 5",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_3 eq 1"
+   ]
+  },
+  "L1_43": {
+   "OR": [
+    "table-counter eq 4",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 1",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 0",
+    "block_3 eq 3",
+    "block_4 eq 4",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_44": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 1",
+    "block_0 eq 1",
+    "block_0 eq 2",
+    "block_1 eq 0",
+    "block_1 eq 2",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "clear_1 eq 0",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_45": {
+   "OR": [
+    "table-counter eq 4",
+    "block_1 eq 3",
+    "block_1 eq 5",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_46": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 1",
+    "block_0 eq 1",
+    "block_0 eq 5",
+    "block_1 eq 1",
+    "block_1 eq 2",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_2 eq 1"
+   ]
+  },
+  "L1_47": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 5",
+    "block_1 eq 2",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_2 eq 3"
+   ]
+  },
+  "L1_48": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 1",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_3 eq 3",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_49": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_1 eq 0",
+    "block_1 eq 1",
+    "block_2 eq 1",
+    "block_2 eq 3",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "clear_1 eq 0"
+   ]
+  },
+  "L1_50": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 1",
+    "table-counter eq 3",
+    "table-counter eq 4",
+    "block_0 eq 0",
+    "block_0 eq 5",
+    "block_1 eq 1",
+    "block_2 eq 0",
+    "block_2 eq 5",
+    "block_3 eq 4",
+    "block_4 eq 4",
+    "clear_0 eq 0",
+    "clear_3 eq 1",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_51": {
+   "OR": [
+    "hand-empty eq 1",
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_3 eq 0",
+    "clear_0 eq 1",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_52": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 4",
+    "block_0 eq 0",
+    "block_0 eq 1",
+    "block_1 eq 2",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 3",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "clear_0 eq 0",
+    "clear_1 eq 1"
+   ]
+  },
+  "L1_53": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 1",
+    "block_1 eq 2",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 3",
+    "block_2 eq 4",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "clear_3 eq 0"
+   ]
+  },
+  "L1_54": {
+   "OR": [
+    "block_1 eq 0",
+    "block_2 eq 4"
+   ]
+  },
+  "L1_55": {
+   "OR": [
+    "table-counter eq 4",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_3 eq 3",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_56": {
+   "OR": [
+    "block_2 eq 5",
+    "clear_1 eq 1",
+    "clear_3 eq 0"
+   ]
+  },
+  "L1_57": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 3",
+    "block_4 eq 4",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_58": {
+   "OR": [
+    "block_0 eq 0",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_3 eq 2",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_59": {
+   "OR": [
+    "hand-empty eq 1",
+    "table-counter eq 5",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 1",
+    "block_3 eq 0",
+    "block_3 eq 2"
+   ]
+  },
+  "L1_60": {
+   "OR": [
+    "block_1 eq 0",
+    "block_2 eq 5",
+    "block_3 eq 2",
+    "block_3 eq 3",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_61": {
+   "OR": [
+    "block_0 eq 0",
+    "block_1 eq 5",
+    "block_3 eq 3",
+    "block_4 eq 4",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_62": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 2",
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_1 eq 2",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 5",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_63": {
+   "OR": [
+    "table-counter eq 5",
+    "block_0 eq 0",
+    "block_1 eq 0",
+    "block_1 eq 1",
+    "block_3 eq 2",
+    "block_3 eq 4",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_64": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 3",
+    "block_1 eq 5",
+    "block_2 eq 4",
+    "block_2 eq 5"
+   ]
+  },
+  "L1_65": {
+   "OR": [
+    "table-counter eq 2",
+    "table-counter eq 5",
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_2 eq 0",
+    "block_3 eq 3",
+    "block_4 eq 0",
+    "clear_2 eq 0",
+    "clear_3 eq 0"
+   ]
+  },
+  "L1_66": {
+   "OR": [
+    "table-counter eq 3",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 1",
+    "block_3 eq 5"
+   ]
+  },
+  "L1_67": {
+   "OR": [
+    "block_0 eq 0",
+    "block_0 eq 1",
+    "block_1 eq 1",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "clear_0 eq 0",
+    "clear_1 eq 1"
+   ]
+  },
+  "L1_68": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_3 eq 4",
+    "clear_0 eq 1"
+   ]
+  },
+  "L1_69": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "clear_1 eq 0",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_70": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 2",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 4",
+    "block_4 eq 0",
+    "clear_3 eq 0"
+   ]
+  },
+  "L1_71": {
+   "OR": [
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 4",
+    "clear_0 eq 1",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_72": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 0",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 2",
+    "block_2 eq 0",
+    "block_3 eq 2",
+    "block_4 eq 4",
+    "clear_1 eq 1"
+   ]
+  },
+  "L1_73": {
+   "OR": [
+    "table-counter eq 2",
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_1 eq 0",
+    "block_1 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 3",
+    "block_3 eq 5",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_74": {
+   "OR": [
+    "table-counter eq 3",
+    "table-counter eq 4",
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 5",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_0 eq 1"
+   ]
+  },
+  "L1_75": {
+   "OR": [
+    "table-counter eq 4",
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 3",
+    "block_2 eq 0",
+    "block_2 eq 1"
+   ]
+  },
+  "L1_76": {
+   "OR": [
+    "table-counter eq 2",
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_2 eq 4",
+    "block_3 eq 0",
+    "block_3 eq 3"
+   ]
+  },
+  "L1_77": {
+   "OR": [
+    "block_0 eq 5",
+    "block_2 eq 1",
+    "block_3 eq 0"
+   ]
+  },
+  "L1_78": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 1",
+    "block_1 eq 3",
+    "block_2 eq 3",
+    "block_3 eq 3",
+    "block_3 eq 4",
+    "block_3 eq 5",
+    "block_4 eq 4",
+    "clear_0 eq 1",
+    "clear_1 eq 0"
+   ]
+  },
+  "L1_79": {
+   "OR": [
+    "table-counter eq 2",
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_1 eq 3",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_2 eq 3",
+    "block_3 eq 5",
+    "clear_2 eq 0"
+   ]
+  },
+  "L1_80": {
+   "OR": [
+    "table-counter eq 4",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 5",
+    "block_3 eq 1",
+    "block_3 eq 3",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_81": {
+   "OR": [
+    "table-counter eq 4",
+    "block_2 eq 0",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "block_3 eq 1",
+    "block_3 eq 2",
+    "block_3 eq 3"
+   ]
+  },
+  "L1_82": {
+   "OR": [
+    "block_0 eq 2",
+    "block_3 eq 2"
+   ]
+  },
+  "L1_83": {
+   "OR": [
+    "table-counter eq 5",
+    "block_0 eq 3",
+    "block_2 eq 0",
+    "block_3 eq 5"
+   ]
+  },
+  "L1_84": {
+   "OR": [
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_85": {
+   "OR": [
+    "table-counter eq 2",
+    "block_1 eq 0",
+    "block_1 eq 2",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_2 eq 1"
+   ]
+  },
+  "L1_86": {
+   "OR": [
+    "block_0 eq 5",
+    "block_1 eq 5",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_87": {
+   "OR": [
+    "table-counter eq 2",
+    "block_0 eq 0",
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 1",
+    "block_1 eq 2",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "clear_0 eq 0"
+   ]
+  },
+  "L1_88": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 5",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_89": {
+   "OR": [
+    "table-counter eq 2",
+    "block_0 eq 1",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_90": {
+   "OR": [
+    "block_0 eq 1",
+    "block_1 eq 2",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "clear_2 eq 0",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_91": {
+   "OR": [
+    "table-counter eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_3 eq 4",
+    "block_4 eq 4",
+    "clear_0 eq 0"
+   ]
+  },
+  "L1_92": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 5",
+    "block_3 eq 3",
+    "block_3 eq 4"
+   ]
+  },
+  "L1_93": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 1",
+    "block_0 eq 2",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 5",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_94": {
+   "OR": [
+    "table-counter eq 4",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 1",
+    "block_2 eq 1",
+    "block_2 eq 3",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_1 eq 0"
+   ]
+  },
+  "L1_95": {
+   "OR": [
+    "table-counter eq 3",
+    "block_1 eq 4",
+    "block_3 eq 2",
+    "block_3 eq 4",
+    "clear_2 eq 0"
+   ]
+  },
+  "L1_96": {
+   "OR": [
+    "table-counter eq 3",
+    "table-counter eq 4",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_2 eq 1",
+    "block_3 eq 0",
+    "block_3 eq 3",
+    "block_4 eq 4",
+    "clear_4 eq 1"
+   ]
+  },
+  "L1_97": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 4",
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 5",
+    "block_4 eq 0",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_98": {
+   "OR": [
+    "block_0 eq 0",
+    "block_0 eq 1",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_3 eq 3",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_99": {
+   "OR": [
+    "block_0 eq 3",
+    "block_1 eq 0",
+    "block_1 eq 5",
+    "block_2 eq 1",
+    "block_3 eq 0",
+    "block_3 eq 2"
+   ]
+  },
+  "L1_100": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 3",
+    "block_0 eq 2",
+    "block_0 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 5",
+    "block_3 eq 5",
+    "block_4 eq 4",
+    "clear_4 eq 0"
+   ]
+  },
+  "L1_101": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 5",
+    "block_1 eq 3",
+    "block_2 eq 4",
+    "block_3 eq 5"
+   ]
+  },
+  "L1_102": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 2",
+    "table-counter eq 4",
+    "block_0 eq 0",
+    "block_0 eq 2",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_3 eq 0",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_1 eq 0"
+   ]
+  },
+  "L1_103": {
+   "OR": [
+    "table-counter eq 5",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_3 eq 4"
+   ]
+  },
+  "L1_104": {
+   "OR": [
+    "hand-empty eq 1",
+    "table-counter eq 2",
+    "block_0 eq 1",
+    "block_0 eq 2",
+    "block_1 eq 1",
+    "block_1 eq 2",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_105": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 0",
+    "block_0 eq 1",
+    "block_0 eq 2",
+    "block_1 eq 2",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "clear_0 eq 0"
+   ]
+  },
+  "L1_106": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 1",
+    "table-counter eq 3",
+    "table-counter eq 5",
+    "block_0 eq 0",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_107": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 5",
+    "block_0 eq 2",
+    "block_1 eq 2",
+    "block_2 eq 4",
+    "clear_3 eq 0"
+   ]
+  },
+  "L1_108": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 3",
+    "table-counter eq 5",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_1 eq 0",
+    "block_1 eq 5",
+    "clear_0 eq 1"
+   ]
+  },
+  "L1_109": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 4",
+    "table-counter eq 5",
+    "block_0 eq 2",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_110": {
+   "OR": [
+    "table-counter eq 5",
+    "block_2 eq 3",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_111": {
+   "OR": [
+    "table-counter eq 4",
+    "block_0 eq 2",
+    "block_2 eq 1",
+    "block_2 eq 5",
+    "block_3 eq 0"
+   ]
+  },
+  "L1_112": {
+   "OR": [
+    "hand-empty eq 1",
+    "table-counter eq 5",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_113": {
+   "OR": [
+    "table-counter eq 5",
+    "block_0 eq 5",
+    "block_1 eq 1",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_114": {
+   "OR": [
+    "hand-empty eq 1",
+    "table-counter eq 5",
+    "block_0 eq 3",
+    "block_0 eq 5",
+    "block_1 eq 1",
+    "block_3 eq 3",
+    "block_3 eq 5",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_115": {
+   "OR": [
+    "block_0 eq 0",
+    "block_1 eq 5",
+    "block_3 eq 3",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_116": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 2",
+    "block_0 eq 0",
+    "block_0 eq 1",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 2",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_0 eq 0",
+    "clear_2 eq 1"
+   ]
+  },
+  "L1_117": {
+   "OR": [
+    "block_0 eq 4",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_3 eq 5",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_118": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 1"
+   ]
+  },
+  "L1_119": {
+   "OR": [
+    "block_0 eq 0",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_120": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 3",
+    "block_0 eq 0",
+    "block_0 eq 2",
+    "block_0 eq 4",
+    "block_1 eq 2",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_2 eq 0",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_4 eq 0",
+    "clear_0 eq 0"
+   ]
+  },
+  "L1_121": {
+   "OR": [
+    "block_0 eq 0",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_2 eq 4",
+    "block_3 eq 3"
+   ]
+  },
+  "L1_122": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 3",
+    "block_0 eq 0",
+    "block_0 eq 2",
+    "block_1 eq 0",
+    "block_1 eq 5",
+    "block_2 eq 3",
+    "block_2 eq 4",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_3 eq 2",
+    "block_3 eq 4",
+    "block_4 eq 0",
+    "block_4 eq 4",
+    "clear_1 eq 0"
+   ]
+  },
+  "L1_123": {
+   "OR": [
+    "table-counter eq 1",
+    "table-counter eq 3",
+    "block_0 eq 1",
+    "block_1 eq 0",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_2 eq 3",
+    "block_2 eq 5",
+    "block_3 eq 0",
+    "block_4 eq 0"
+   ]
+  },
+  "L1_124": {
+   "OR": [
+    "hand-empty eq 0",
+    "table-counter eq 1",
+    "table-counter eq 3",
+    "table-counter eq 4",
+    "block_1 eq 0",
+    "block_1 eq 3",
+    "block_1 eq 5",
+    "block_2 eq 0",
+    "block_2 eq 5",
+    "block_3 eq 1",
+    "block_4 eq 0",
+    "block_4 eq 4"
+   ]
+  },
+  "L1_125": {
+   "OR": [
+    "block_0 eq 2",
+    "block_0 eq 3",
+    "block_0 eq 4",
+    "block_0 eq 5",
+    "block_1 eq 0",
+    "block_1 eq 3",
+    "block_2 eq 0",
+    "block_4 eq 4",
+    "clear_0 eq 1"
+   ]
+  },
+  "L1_126": {
+   "OR": [
+    "table-counter eq 1",
+    "block_0 eq 1",
+    "block_1 eq 2",
+    "block_1 eq 3",
+    "block_1 eq 4",
+    "block_1 eq 5",
+    "block_2 eq 3",
+    "block_3 eq 0",
+    "block_3 eq 4",
+    "block_4 eq 0"
+   ]
+  }
+ },
+ "linear": {
+  "bias": {
+   "choose_table": 13199.0,
+   "choose_block_0": 12317.0,
+   "choose_block_1": 12291.0,
+   "choose_block_2": 12656.0,
+   "choose_block_3": 14583.0,
+   "choose_block_4": 11658.0
+  },
+  "weights": {
+   "choose_table": {
+    "L1_0": 1064.0,
+    "L1_4": -614.0,
+    "L1_11": -311.0,
+    "L1_88": 344.0,
+    "L1_18": -116.0,
+    "L1_37": -50.0,
+    "L1_86": 517.0,
+    "L1_25": -397.0,
+    "L1_38": -380.0,
+    "L1_10": -281.0,
+    "L1_113": 341.0,
+    "L1_91": 115.0,
+    "L1_110": 16.0,
+    "L1_16": 0.0,
+    "L1_46": 26.0,
+    "L1_5": 94.0,
+    "L1_83": 94.0,
+    "L1_55": 129.0,
+    "L1_125": -18.0,
+    "L1_52": 233.0,
+    "L1_82": 37.0,
+    "L1_39": 49.0,
+    "L1_49": 225.0,
+    "L1_40": -5.0,
+    "L1_63": -220.0,
+    "L1_99": -5.0,
+    "L1_75": -4.0,
+    "L1_112": 209.0,
+    "L1_14": -76.0,
+    "L1_117": 201.0,
+    "L1_80": -49.0,
+    "L1_73": -33.0,
+    "L1_50": -65.0,
+    "L1_56": 111.0,
+    "L1_105": 192.0,
+    "L1_12": -151.0,
+    "L1_21": 191.0,
+    "L1_59": 137.0,
+    "L1_9": 184.0,
+    "L1_116": 183.0,
+    "L1_58": -51.0,
+    "L1_41": 176.0,
+    "L1_115": 120.0,
+    "L1_15": 108.0,
+    "L1_101": 69.0,
+    "L1_126": 92.0,
+    "L1_45": 5.0,
+    "L1_92": -137.0,
+    "L1_68": -56.0,
+    "L1_62": 164.0,
+    "L1_61": -13.0,
+    "L1_114": 133.0,
+    "L1_98": 0.0,
+    "L1_42": 148.0,
+    "L1_67": 97.0,
+    "L1_47": 21.0,
+    "L1_53": 58.0,
+    "L1_89": 80.0,
+    "L1_103": -47.0,
+    "L1_19": 83.0,
+    "L1_93": 134.0,
+    "L1_23": 14.0,
+    "L1_44": 131.0,
+    "L1_104": 97.0,
+    "L1_84": 22.0,
+    "L1_33": 126.0,
+    "L1_124": 124.0,
+    "L1_119": 50.0,
+    "L1_30": 22.0,
+    "L1_7": 42.0,
+    "L1_1": -97.0,
+    "L1_2": -20.0,
+    "L1_43": 19.0,
+    "L1_69": 47.0,
+    "L1_35": 101.0,
+    "L1_36": -3.0,
+    "L1_90": 36.0,
+    "L1_26": -42.0,
+    "L1_13": 73.0,
+    "L1_24": 56.0,
+    "L1_120": 96.0,
+    "L1_122": 17.0,
+    "L1_102": 93.0,
+    "L1_108": 25.0,
+    "L1_64": 57.0,
+    "L1_34": 6.0,
+    "L1_96": 7.0,
+    "L1_123": 44.0,
+    "L1_100": 86.0,
+    "L1_6": -5.0,
+    "L1_94": 61.0,
+    "L1_57": 44.0,
+    "L1_8": 71.0,
+    "L1_95": 81.0,
+    "L1_87": 78.0,
+    "L1_109": -25.0,
+    "L1_28": -3.0,
+    "L1_22": -6.0,
+    "L1_71": 4.0,
+    "L1_118": 49.0,
+    "L1_78": -8.0,
+    "L1_85": 40.0,
+    "L1_76": -54.0,
+    "L1_97": 65.0,
+    "L1_32": 64.0,
+    "L1_27": -2.0,
+    "L1_79": 20.0,
+    "L1_20": 30.0,
+    "L1_107": 33.0,
+    "L1_77": -40.0,
+    "L1_121": -49.0,
+    "L1_60": -52.0,
+    "L1_29": 51.0,
+    "L1_54": -50.0,
+    "L1_51": -1.0,
+    "L1_81": 46.0,
+    "L1_17": 31.0,
+    "L1_74": 15.0,
+    "L1_111": -25.0,
+    "L1_65": -11.0,
+    "L1_48": 19.0,
+    "L1_72": 20.0,
+    "L1_106": -26.0,
+    "L1_70": 4.0,
+    "L1_66": 1.0,
+    "L1_31": 1.0,
+    "L1_3": 6.0
+   },
+   "choose_block_0": {
+    "L1_0": 1364.0,
+    "L1_4": 83.0,
+    "L1_11": -799.0,
+    "L1_88": -248.0,
+    "L1_18": -178.0,
+    "L1_37": -552.0,
+    "L1_86": 222.0,
+    "L1_25": 333.0,
+    "L1_38": 267.0,
+    "L1_10": 374.0,
+    "L1_113": -89.0,
+    "L1_91": -329.0,
+    "L1_110": -182.0,
+    "L1_16": 313.0,
+    "L1_46": -18.0,
+    "L1_5": 83.0,
+    "L1_83": 72.0,
+    "L1_55": -256.0,
+    "L1_125": 242.0,
+    "L1_52": 183.0,
+    "L1_82": 15.0,
+    "L1_39": -150.0,
+    "L1_49": 70.0,
+    "L1_40": 156.0,
+    "L1_63": 91.0,
+    "L1_99": 103.0,
+    "L1_75": 210.0,
+    "L1_112": 77.0,
+    "L1_14": -158.0,
+    "L1_117": -27.0,
+    "L1_80": 196.0,
+    "L1_73": 18.0,
+    "L1_50": -84.0,
+    "L1_56": 124.0,
+    "L1_105": 121.0,
+    "L1_12": 192.0,
+    "L1_21": 92.0,
+    "L1_59": -186.0,
+    "L1_9": -39.0,
+    "L1_116": -6.0,
+    "L1_58": -82.0,
+    "L1_41": 15.0,
+    "L1_115": -176.0,
+    "L1_15": 94.0,
+    "L1_101": 60.0,
+    "L1_126": 169.0,
+    "L1_45": 119.0,
+    "L1_92": 168.0,
+    "L1_68": 168.0,
+    "L1_62": -56.0,
+    "L1_61": -163.0,
+    "L1_114": -163.0,
+    "L1_98": -154.0,
+    "L1_42": -35.0,
+    "L1_67": 105.0,
+    "L1_47": -147.0,
+    "L1_53": 143.0,
+    "L1_89": 142.0,
+    "L1_103": 139.0,
+    "L1_19": -138.0,
+    "L1_93": 92.0,
+    "L1_23": -106.0,
+    "L1_44": -7.0,
+    "L1_104": 128.0,
+    "L1_84": 57.0,
+    "L1_33": 48.0,
+    "L1_124": 48.0,
+    "L1_119": 17.0,
+    "L1_30": -85.0,
+    "L1_7": -24.0,
+    "L1_1": 114.0,
+    "L1_2": 109.0,
+    "L1_43": 41.0,
+    "L1_69": 38.0,
+    "L1_35": 31.0,
+    "L1_36": -38.0,
+    "L1_90": 54.0,
+    "L1_26": 38.0,
+    "L1_13": 37.0,
+    "L1_24": 17.0,
+    "L1_120": -78.0,
+    "L1_122": 95.0,
+    "L1_102": 38.0,
+    "L1_108": 80.0,
+    "L1_64": -47.0,
+    "L1_34": 18.0,
+    "L1_96": 16.0,
+    "L1_123": 74.0,
+    "L1_100": 82.0,
+    "L1_6": 86.0,
+    "L1_94": 29.0,
+    "L1_57": 40.0,
+    "L1_8": 66.0,
+    "L1_95": 73.0,
+    "L1_87": 20.0,
+    "L1_109": 1.0,
+    "L1_28": 40.0,
+    "L1_22": -42.0,
+    "L1_71": 68.0,
+    "L1_118": 68.0,
+    "L1_78": -4.0,
+    "L1_85": 33.0,
+    "L1_76": 31.0,
+    "L1_97": 10.0,
+    "L1_32": -21.0,
+    "L1_27": 8.0,
+    "L1_79": -48.0,
+    "L1_20": 61.0,
+    "L1_107": 43.0,
+    "L1_77": 40.0,
+    "L1_121": 42.0,
+    "L1_60": 19.0,
+    "L1_29": -52.0,
+    "L1_54": 29.0,
+    "L1_51": 49.0,
+    "L1_81": -23.0,
+    "L1_17": 46.0,
+    "L1_74": 43.0,
+    "L1_111": 12.0,
+    "L1_65": -36.0,
+    "L1_48": -6.0,
+    "L1_72": -32.0,
+    "L1_106": 25.0,
+    "L1_70": 28.0,
+    "L1_66": 24.0,
+    "L1_31": -9.0,
+    "L1_3": 17.0
+   },
+   "choose_block_1": {
+    "L1_0": 1411.0,
+    "L1_4": -943.0,
+    "L1_11": -817.0,
+    "L1_88": -103.0,
+    "L1_18": 87.0,
+    "L1_37": 213.0,
+    "L1_86": -142.0,
+    "L1_25": 372.0,
+    "L1_38": -378.0,
+    "L1_10": 17.0,
+    "L1_113": 46.0,
+    "L1_91": -82.0,
+    "L1_110": -301.0,
+    "L1_16": 132.0,
+    "L1_46": 3.0,
+    "L1_5": 131.0,
+    "L1_83": 75.0,
+    "L1_55": 68.0,
+    "L1_125": 185.0,
+    "L1_52": 203.0,
+    "L1_82": 69.0,
+    "L1_39": 17.0,
+    "L1_49": -155.0,
+    "L1_40": -225.0,
+    "L1_63": 27.0,
+    "L1_99": -12.0,
+    "L1_75": -16.0,
+    "L1_112": -25.0,
+    "L1_14": -72.0,
+    "L1_117": -6.0,
+    "L1_80": 132.0,
+    "L1_73": 31.0,
+    "L1_50": 106.0,
+    "L1_56": 50.0,
+    "L1_105": 75.0,
+    "L1_12": 104.0,
+    "L1_21": 42.0,
+    "L1_59": -133.0,
+    "L1_9": 100.0,
+    "L1_116": 103.0,
+    "L1_58": 35.0,
+    "L1_41": 96.0,
+    "L1_115": 69.0,
+    "L1_15": -15.0,
+    "L1_101": 24.0,
+    "L1_126": 81.0,
+    "L1_45": 168.0,
+    "L1_92": 0.0,
+    "L1_68": 78.0,
+    "L1_62": -13.0,
+    "L1_61": -3.0,
+    "L1_114": 89.0,
+    "L1_98": -35.0,
+    "L1_42": 60.0,
+    "L1_67": 105.0,
+    "L1_47": 96.0,
+    "L1_53": 31.0,
+    "L1_89": 9.0,
+    "L1_103": -32.0,
+    "L1_19": 54.0,
+    "L1_93": 69.0,
+    "L1_23": 123.0,
+    "L1_44": 110.0,
+    "L1_104": 100.0,
+    "L1_84": 29.0,
+    "L1_33": 1.0,
+    "L1_124": -29.0,
+    "L1_119": 67.0,
+    "L1_30": 118.0,
+    "L1_7": 117.0,
+    "L1_1": 11.0,
+    "L1_2": 73.0,
+    "L1_43": 16.0,
+    "L1_69": 106.0,
+    "L1_35": 106.0,
+    "L1_36": 7.0,
+    "L1_90": 50.0,
+    "L1_26": 11.0,
+    "L1_13": 43.0,
+    "L1_24": 79.0,
+    "L1_120": 64.0,
+    "L1_122": 16.0,
+    "L1_102": 13.0,
+    "L1_108": -14.0,
+    "L1_64": 89.0,
+    "L1_34": 89.0,
+    "L1_96": 40.0,
+    "L1_123": 71.0,
+    "L1_100": 37.0,
+    "L1_6": 38.0,
+    "L1_94": -16.0,
+    "L1_57": -53.0,
+    "L1_8": 81.0,
+    "L1_95": 53.0,
+    "L1_87": 28.0,
+    "L1_109": 25.0,
+    "L1_28": -16.0,
+    "L1_22": -37.0,
+    "L1_71": 9.0,
+    "L1_118": 5.0,
+    "L1_78": -35.0,
+    "L1_85": 3.0,
+    "L1_76": 65.0,
+    "L1_97": 42.0,
+    "L1_32": 51.0,
+    "L1_27": 51.0,
+    "L1_79": 9.0,
+    "L1_20": 62.0,
+    "L1_107": -11.0,
+    "L1_77": 45.0,
+    "L1_121": 25.0,
+    "L1_60": -28.0,
+    "L1_29": 3.0,
+    "L1_54": -5.0,
+    "L1_51": 12.0,
+    "L1_81": 44.0,
+    "L1_17": 14.0,
+    "L1_74": -5.0,
+    "L1_111": 3.0,
+    "L1_65": -2.0,
+    "L1_48": -3.0,
+    "L1_72": -10.0,
+    "L1_106": -1.0,
+    "L1_70": 16.0,
+    "L1_66": 22.0,
+    "L1_31": -19.0,
+    "L1_3": 2.0
+   },
+   "choose_block_2": {
+    "L1_0": 1965.0,
+    "L1_4": -957.0,
+    "L1_11": -811.0,
+    "L1_88": -92.0,
+    "L1_18": 180.0,
+    "L1_37": -205.0,
+    "L1_86": -84.0,
+    "L1_25": 165.0,
+    "L1_38": -223.0,
+    "L1_10": -67.0,
+    "L1_113": -80.0,
+    "L1_91": 52.0,
+    "L1_110": -186.0,
+    "L1_16": -99.0,
+    "L1_46": 233.0,
+    "L1_5": 211.0,
+    "L1_83": -12.0,
+    "L1_55": 48.0,
+    "L1_125": 36.0,
+    "L1_52": 128.0,
+    "L1_82": 190.0,
+    "L1_39": 16.0,
+    "L1_49": -72.0,
+    "L1_40": 2.0,
+    "L1_63": -93.0,
+    "L1_99": 6.0,
+    "L1_75": 8.0,
+    "L1_112": -115.0,
+    "L1_14": 3.0,
+    "L1_117": -41.0,
+    "L1_80": 111.0,
+    "L1_73": 196.0,
+    "L1_50": 90.0,
+    "L1_56": -14.0,
+    "L1_105": 12.0,
+    "L1_12": -63.0,
+    "L1_21": 49.0,
+    "L1_59": 62.0,
+    "L1_9": 119.0,
+    "L1_116": 67.0,
+    "L1_58": 135.0,
+    "L1_41": 125.0,
+    "L1_115": 44.0,
+    "L1_15": 175.0,
+    "L1_101": -67.0,
+    "L1_126": 9.0,
+    "L1_45": -44.0,
+    "L1_92": -34.0,
+    "L1_68": -118.0,
+    "L1_62": -22.0,
+    "L1_61": -57.0,
+    "L1_114": 93.0,
+    "L1_98": 64.0,
+    "L1_42": 72.0,
+    "L1_67": -4.0,
+    "L1_47": 35.0,
+    "L1_53": 52.0,
+    "L1_89": -19.0,
+    "L1_103": 4.0,
+    "L1_19": -4.0,
+    "L1_93": 30.0,
+    "L1_23": 133.0,
+    "L1_44": 113.0,
+    "L1_104": 75.0,
+    "L1_84": 11.0,
+    "L1_33": 6.0,
+    "L1_124": 69.0,
+    "L1_119": 30.0,
+    "L1_30": 46.0,
+    "L1_7": 55.0,
+    "L1_1": 1.0,
+    "L1_2": 81.0,
+    "L1_43": 64.0,
+    "L1_69": 41.0,
+    "L1_35": -10.0,
+    "L1_36": 103.0,
+    "L1_90": 85.0,
+    "L1_26": -19.0,
+    "L1_13": -25.0,
+    "L1_24": 89.0,
+    "L1_120": 9.0,
+    "L1_122": 64.0,
+    "L1_102": -21.0,
+    "L1_108": -44.0,
+    "L1_64": 4.0,
+    "L1_34": 68.0,
+    "L1_96": 88.0,
+    "L1_123": 23.0,
+    "L1_100": -10.0,
+    "L1_6": -44.0,
+    "L1_94": 84.0,
+    "L1_57": -1.0,
+    "L1_8": -27.0,
+    "L1_95": 37.0,
+    "L1_87": 48.0,
+    "L1_109": -21.0,
+    "L1_28": 2.0,
+    "L1_22": 33.0,
+    "L1_71": 32.0,
+    "L1_118": -11.0,
+    "L1_78": 44.0,
+    "L1_85": 48.0,
+    "L1_76": 27.0,
+    "L1_97": 25.0,
+    "L1_32": 4.0,
+    "L1_27": 63.0,
+    "L1_79": 62.0,
+    "L1_20": -33.0,
+    "L1_107": -26.0,
+    "L1_77": 55.0,
+    "L1_121": -30.0,
+    "L1_60": 52.0,
+    "L1_29": 28.0,
+    "L1_54": 32.0,
+    "L1_51": 32.0,
+    "L1_81": 19.0,
+    "L1_17": -4.0,
+    "L1_74": 3.0,
+    "L1_111": -6.0,
+    "L1_65": -12.0,
+    "L1_48": -16.0,
+    "L1_72": 7.0,
+    "L1_106": 21.0,
+    "L1_70": -8.0,
+    "L1_66": 22.0,
+    "L1_31": -13.0,
+    "L1_3": 2.0
+   },
+   "choose_block_3": {
+    "L1_0": 642.0,
+    "L1_4": -33.0,
+    "L1_11": -60.0,
+    "L1_88": 400.0,
+    "L1_18": -660.0,
+    "L1_37": 10.0,
+    "L1_86": 303.0,
+    "L1_25": -158.0,
+    "L1_38": -359.0,
+    "L1_10": 61.0,
+    "L1_113": -62.0,
+    "L1_91": 25.0,
+    "L1_110": 323.0,
+    "L1_16": 82.0,
+    "L1_46": 48.0,
+    "L1_5": 49.0,
+    "L1_83": 15.0,
+    "L1_55": -36.0,
+    "L1_125": 127.0,
+    "L1_52": -24.0,
+    "L1_82": -231.0,
+    "L1_39": 230.0,
+    "L1_49": 14.0,
+    "L1_40": 24.0,
+    "L1_63": 135.0,
+    "L1_99": -212.0,
+    "L1_75": 37.0,
+    "L1_112": -28.0,
+    "L1_14": 82.0,
+    "L1_117": 34.0,
+    "L1_80": -57.0,
+    "L1_73": -29.0,
+    "L1_50": 4.0,
+    "L1_56": -194.0,
+    "L1_105": 61.0,
+    "L1_12": -53.0,
+    "L1_21": 136.0,
+    "L1_59": -176.0,
+    "L1_9": 132.0,
+    "L1_116": 81.0,
+    "L1_58": 180.0,
+    "L1_41": 74.0,
+    "L1_115": 11.0,
+    "L1_15": 0.0,
+    "L1_101": -68.0,
+    "L1_126": 26.0,
+    "L1_45": 130.0,
+    "L1_92": 3.0,
+    "L1_68": 85.0,
+    "L1_62": 28.0,
+    "L1_61": 12.0,
+    "L1_114": -66.0,
+    "L1_98": 49.0,
+    "L1_42": 97.0,
+    "L1_67": 104.0,
+    "L1_47": -32.0,
+    "L1_53": 57.0,
+    "L1_89": -43.0,
+    "L1_103": 7.0,
+    "L1_19": -22.0,
+    "L1_93": 94.0,
+    "L1_23": 5.0,
+    "L1_44": 94.0,
+    "L1_104": 125.0,
+    "L1_84": -17.0,
+    "L1_33": 93.0,
+    "L1_124": 33.0,
+    "L1_119": 122.0,
+    "L1_30": -39.0,
+    "L1_7": 45.0,
+    "L1_1": -49.0,
+    "L1_2": 0.0,
+    "L1_43": 16.0,
+    "L1_69": 56.0,
+    "L1_35": 26.0,
+    "L1_36": -7.0,
+    "L1_90": 3.0,
+    "L1_26": -6.0,
+    "L1_13": 100.0,
+    "L1_24": 98.0,
+    "L1_120": 23.0,
+    "L1_122": 55.0,
+    "L1_102": 11.0,
+    "L1_108": 42.0,
+    "L1_64": -24.0,
+    "L1_34": 43.0,
+    "L1_96": 30.0,
+    "L1_123": 71.0,
+    "L1_100": 38.0,
+    "L1_6": -80.0,
+    "L1_94": -2.0,
+    "L1_57": 6.0,
+    "L1_8": 29.0,
+    "L1_95": -60.0,
+    "L1_87": 36.0,
+    "L1_109": 77.0,
+    "L1_28": 16.0,
+    "L1_22": 68.0,
+    "L1_71": 24.0,
+    "L1_118": -32.0,
+    "L1_78": 1.0,
+    "L1_85": 67.0,
+    "L1_76": 7.0,
+    "L1_97": 43.0,
+    "L1_32": -15.0,
+    "L1_27": 27.0,
+    "L1_79": 6.0,
+    "L1_20": 6.0,
+    "L1_107": -14.0,
+    "L1_77": -50.0,
+    "L1_121": 54.0,
+    "L1_60": 45.0,
+    "L1_29": -29.0,
+    "L1_54": 23.0,
+    "L1_51": -24.0,
+    "L1_81": -34.0,
+    "L1_17": -1.0,
+    "L1_74": -23.0,
+    "L1_111": -8.0,
+    "L1_65": 24.0,
+    "L1_48": 33.0,
+    "L1_72": -6.0,
+    "L1_106": 22.0,
+    "L1_70": 25.0,
+    "L1_66": 18.0,
+    "L1_31": -12.0,
+    "L1_3": -1.0
+   },
+   "choose_block_4": {
+    "L1_0": 2047.0,
+    "L1_4": 232.0,
+    "L1_11": -819.0,
+    "L1_88": -678.0,
+    "L1_18": 222.0,
+    "L1_37": 416.0,
+    "L1_86": 273.0,
+    "L1_25": -31.0,
+    "L1_38": -103.0,
+    "L1_10": -41.0,
+    "L1_113": -80.0,
+    "L1_91": 58.0,
+    "L1_110": -22.0,
+    "L1_16": -26.0,
+    "L1_46": 284.0,
+    "L1_5": 278.0,
+    "L1_83": -268.0,
+    "L1_55": 84.0,
+    "L1_125": 186.0,
+    "L1_52": 117.0,
+    "L1_82": -142.0,
+    "L1_39": -88.0,
+    "L1_49": 155.0,
+    "L1_40": 151.0,
+    "L1_63": 73.0,
+    "L1_99": -69.0,
+    "L1_75": 141.0,
+    "L1_112": -169.0,
+    "L1_14": 205.0,
+    "L1_117": -153.0,
+    "L1_80": 200.0,
+    "L1_73": 115.0,
+    "L1_50": 196.0,
+    "L1_56": -57.0,
+    "L1_105": -44.0,
+    "L1_12": -140.0,
+    "L1_21": 124.0,
+    "L1_59": -5.0,
+    "L1_9": 85.0,
+    "L1_116": 113.0,
+    "L1_58": 73.0,
+    "L1_41": 157.0,
+    "L1_115": 112.0,
+    "L1_15": 114.0,
+    "L1_101": -171.0,
+    "L1_126": -7.0,
+    "L1_45": -54.0,
+    "L1_92": 19.0,
+    "L1_68": 9.0,
+    "L1_62": 10.0,
+    "L1_61": 56.0,
+    "L1_114": -7.0,
+    "L1_98": 2.0,
+    "L1_42": 114.0,
+    "L1_67": 147.0,
+    "L1_47": -40.0,
+    "L1_53": 94.0,
+    "L1_89": -48.0,
+    "L1_103": 65.0,
+    "L1_19": 132.0,
+    "L1_93": -51.0,
+    "L1_23": 75.0,
+    "L1_44": 6.0,
+    "L1_104": 107.0,
+    "L1_84": 127.0,
+    "L1_33": 63.0,
+    "L1_124": 33.0,
+    "L1_119": 61.0,
+    "L1_30": -20.0,
+    "L1_7": 24.0,
+    "L1_1": 90.0,
+    "L1_2": 74.0,
+    "L1_43": 108.0,
+    "L1_69": 55.0,
+    "L1_35": 25.0,
+    "L1_36": -27.0,
+    "L1_90": 102.0,
+    "L1_26": 100.0,
+    "L1_13": -98.0,
+    "L1_24": 72.0,
+    "L1_120": 21.0,
+    "L1_122": 89.0,
+    "L1_102": -3.0,
+    "L1_108": -91.0,
+    "L1_64": 0.0,
+    "L1_34": 75.0,
+    "L1_96": 87.0,
+    "L1_123": 88.0,
+    "L1_100": -76.0,
+    "L1_6": -76.0,
+    "L1_94": 42.0,
+    "L1_57": 81.0,
+    "L1_8": -38.0,
+    "L1_95": 76.0,
+    "L1_87": -20.0,
+    "L1_109": -41.0,
+    "L1_28": -69.0,
+    "L1_22": 29.0,
+    "L1_71": 18.0,
+    "L1_118": -32.0,
+    "L1_78": 68.0,
+    "L1_85": 22.0,
+    "L1_76": 14.0,
+    "L1_97": 28.0,
+    "L1_32": 16.0,
+    "L1_27": -27.0,
+    "L1_79": -1.0,
+    "L1_20": -26.0,
+    "L1_107": -59.0,
+    "L1_77": 26.0,
+    "L1_121": -26.0,
+    "L1_60": 4.0,
+    "L1_29": 30.0,
+    "L1_54": -4.0,
+    "L1_51": 30.0,
+    "L1_81": 49.0,
+    "L1_17": 17.0,
+    "L1_74": -3.0,
+    "L1_111": 40.0,
+    "L1_65": -19.0,
+    "L1_48": -4.0,
+    "L1_72": 12.0,
+    "L1_106": 32.0,
+    "L1_70": 15.0,
+    "L1_66": -4.0,
+    "L1_31": 22.0,
+    "L1_3": 4.0
+   }
+  }
+ },
+ "training_dataset": "32_32::blocksworld_ci_5_4::reg",
+ "training_metadata": {
+  "run_id": "blocksworld_ci_5_4__32_32__s2026__onehot__128__mse",
+  "instance": "blocksworld_ci_5_4",
+  "teacher": "32_32",
+  "seed": 2026,
+  "data_seed": 2026,
+  "binarization": "onehot",
+  "size": 128,
+  "loss": "mse",
+  "kl_temperature": null,
+  "arm": "A12",
+  "quant_bits": 12,
+  "quant_scale": 0.011859431113041373
+ }
+}

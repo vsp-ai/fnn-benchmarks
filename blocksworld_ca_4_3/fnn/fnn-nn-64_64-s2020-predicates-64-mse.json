@@ -1,0 +1,941 @@
+{
+ "atoms": {
+  "type": "predicates",
+  "len": 34,
+  "content": [
+   "guard:block_0 eq 0",
+   "guard:block_0 eq 1",
+   "guard:block_0 eq 2",
+   "guard:block_0 eq 3",
+   "guard:block_0 eq 4",
+   "guard:block_1 eq 0",
+   "guard:block_1 eq 1",
+   "guard:block_1 eq 2",
+   "guard:block_1 eq 3",
+   "guard:block_1 eq 4",
+   "guard:block_2 eq 0",
+   "guard:block_2 eq 1",
+   "guard:block_2 eq 2",
+   "guard:block_2 eq 3",
+   "guard:block_2 eq 4",
+   "guard:block_3 eq 0",
+   "guard:block_3 eq 1",
+   "guard:block_3 eq 2",
+   "guard:block_3 eq 3",
+   "guard:block_3 eq 4",
+   "guard:clear_0 geq 1",
+   "guard:clear_1 geq 1",
+   "guard:clear_2 geq 1",
+   "guard:clear_3 geq 1",
+   "guard:hand-empty geq 1",
+   "guard:clear_0 leq 0",
+   "guard:clear_1 leq 0",
+   "guard:clear_2 leq 0",
+   "guard:clear_3 leq 0",
+   "guard:cost_block_0 leq 49",
+   "guard:cost_block_1 leq 49",
+   "guard:cost_block_2 leq 49",
+   "guard:cost_block_3 leq 49",
+   "guard:hand-empty leq 0"
+  ]
+ },
+ "rules": {
+  "L1_0": {
+   "AND": [
+    "guard:block_3 eq 1"
+   ]
+  },
+  "L1_1": {
+   "OR": [
+    "guard:block_1 eq 1",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 1",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_2": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 1",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:clear_2 geq 1"
+   ]
+  },
+  "L1_3": {
+   "OR": [
+    "guard:block_0 eq 2",
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 1",
+    "guard:block_1 eq 4",
+    "guard:block_3 eq 3",
+    "guard:clear_0 geq 1"
+   ]
+  },
+  "L1_4": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_0 leq 0",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_5": {
+   "OR": [
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 1",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:clear_3 geq 1",
+    "guard:clear_2 leq 0"
+   ]
+  },
+  "L1_6": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_2 eq 0",
+    "guard:clear_0 leq 0"
+   ]
+  },
+  "L1_7": {
+   "OR": [
+    "guard:block_0 eq 2",
+    "guard:clear_1 leq 0"
+   ]
+  },
+  "L1_8": {
+   "OR": [
+    "guard:block_3 eq 3"
+   ]
+  },
+  "L1_9": {
+   "OR": [
+    "guard:block_1 eq 1",
+    "guard:block_3 eq 0",
+    "guard:clear_0 geq 1"
+   ]
+  },
+  "L1_10": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 1",
+    "guard:block_1 eq 2",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 3",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3"
+   ]
+  },
+  "L1_11": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_3 geq 1"
+   ]
+  },
+  "L1_12": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_0 leq 0",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_13": {
+   "OR": [
+    "guard:block_0 eq 2",
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 1",
+    "guard:block_2 eq 0",
+    "guard:block_3 eq 0"
+   ]
+  },
+  "L1_14": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_1 eq 1",
+    "guard:block_1 eq 2",
+    "guard:block_3 eq 0"
+   ]
+  },
+  "L1_15": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 1",
+    "guard:block_3 eq 0"
+   ]
+  },
+  "L1_16": {
+   "OR": [
+    "guard:block_3 eq 3",
+    "guard:clear_0 geq 1"
+   ]
+  },
+  "L1_17": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3"
+   ]
+  },
+  "L1_18": {
+   "OR": [
+    "guard:block_0 eq 2",
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_2 eq 0",
+    "guard:block_3 eq 0"
+   ]
+  },
+  "L1_19": {
+   "OR": [
+    "guard:block_1 eq 4",
+    "guard:block_3 eq 3",
+    "guard:clear_1 leq 0"
+   ]
+  },
+  "L1_20": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 1",
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 1",
+    "guard:block_1 eq 2",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 3",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 0",
+    "guard:clear_1 geq 1",
+    "guard:clear_0 leq 0"
+   ]
+  },
+  "L1_21": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_3 leq 0"
+   ]
+  },
+  "L1_22": {
+   "OR": [
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 1",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:clear_3 geq 1",
+    "guard:hand-empty geq 1"
+   ]
+  },
+  "L1_23": {
+   "OR": [
+    "guard:block_0 eq 4",
+    "guard:block_2 eq 4",
+    "guard:clear_0 leq 0",
+    "guard:clear_3 leq 0"
+   ]
+  },
+  "L1_24": {
+   "OR": [
+    "guard:block_1 eq 3",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 4"
+   ]
+  },
+  "L1_25": {
+   "OR": [
+    "guard:block_2 eq 0",
+    "guard:block_3 eq 3"
+   ]
+  },
+  "L1_26": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_3 eq 0",
+    "guard:clear_2 leq 0",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_27": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_2 eq 1",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:clear_1 geq 1",
+    "guard:clear_0 leq 0"
+   ]
+  },
+  "L1_28": {
+   "OR": [
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 3",
+    "guard:clear_3 leq 0",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_29": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 3"
+   ]
+  },
+  "L1_30": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 1",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_0 leq 0"
+   ]
+  },
+  "L1_31": {
+   "OR": [
+    "guard:block_1 eq 3",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 1"
+   ]
+  },
+  "L1_32": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 4",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 3",
+    "guard:block_2 eq 4"
+   ]
+  },
+  "L1_33": {
+   "OR": [
+    "guard:block_3 eq 0"
+   ]
+  },
+  "L1_34": {
+   "OR": [
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_2 leq 0"
+   ]
+  },
+  "L1_35": {
+   "OR": [
+    "guard:block_1 eq 1",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 3",
+    "guard:clear_3 leq 0"
+   ]
+  },
+  "L1_36": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 1",
+    "guard:block_3 eq 0"
+   ]
+  },
+  "L1_37": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 1",
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:clear_3 geq 1",
+    "guard:clear_0 leq 0",
+    "guard:clear_2 leq 0"
+   ]
+  },
+  "L1_38": {
+   "OR": [
+    "guard:block_0 eq 3",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 2",
+    "guard:clear_2 leq 0",
+    "guard:clear_3 leq 0"
+   ]
+  },
+  "L1_39": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_1 eq 1",
+    "guard:block_2 eq 1"
+   ]
+  },
+  "L1_40": {
+   "OR": [
+    "guard:block_2 eq 2"
+   ]
+  },
+  "L1_41": {
+   "OR": [
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 4"
+   ]
+  },
+  "L1_42": {
+   "OR": [
+    "guard:block_0 eq 2",
+    "guard:block_0 eq 4",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_3 leq 0",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_43": {
+   "OR": [
+    "guard:block_0 eq 2",
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 3",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 3",
+    "guard:clear_0 geq 1",
+    "guard:clear_2 leq 0",
+    "guard:clear_3 leq 0"
+   ]
+  },
+  "L1_44": {
+   "OR": [
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 3"
+   ]
+  },
+  "L1_45": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_3 eq 0"
+   ]
+  },
+  "L1_46": {
+   "OR": [
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 3",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 0",
+    "guard:clear_3 leq 0",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_47": {
+   "OR": [
+    "guard:block_0 eq 2",
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 3"
+   ]
+  },
+  "L1_48": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3"
+   ]
+  },
+  "L1_49": {
+   "OR": [
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 3",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 1",
+    "guard:clear_1 geq 1",
+    "guard:clear_2 leq 0"
+   ]
+  },
+  "L1_50": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_3 geq 1"
+   ]
+  },
+  "L1_51": {
+   "OR": [
+    "guard:block_0 eq 2",
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_3 geq 1",
+    "guard:clear_1 leq 0"
+   ]
+  },
+  "L1_52": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 1",
+    "guard:block_0 eq 4",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 0",
+    "guard:block_2 eq 3",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_2 geq 1",
+    "guard:clear_0 leq 0",
+    "guard:clear_3 leq 0",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_53": {
+   "OR": [
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 2",
+    "guard:block_1 eq 3",
+    "guard:block_1 eq 4",
+    "guard:block_2 eq 3",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_0 leq 0",
+    "guard:hand-empty leq 0"
+   ]
+  },
+  "L1_54": {
+   "OR": [
+    "guard:block_0 eq 0",
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 0",
+    "guard:block_2 eq 1",
+    "guard:block_3 eq 0"
+   ]
+  },
+  "L1_55": {
+   "OR": [
+    "guard:block_0 eq 1",
+    "guard:block_0 eq 3",
+    "guard:block_1 eq 0",
+    "guard:block_1 eq 2",
+    "guard:block_2 eq 2",
+    "guard:block_2 eq 3",
+    "guard:block_2 eq 4",
+    "guard:block_3 eq 0",
+    "guard:block_3 eq 3",
+    "guard:clear_2 geq 1"
+   ]
+  }
+ },
+ "linear": {
+  "bias": {
+   "choose_table": 8995.0,
+   "choose_block_0": 8302.0,
+   "choose_block_1": 8862.0,
+   "choose_block_2": 9463.0,
+   "choose_block_3": 7748.0
+  },
+  "weights": {
+   "choose_table": {
+    "L1_0": 1158.0,
+    "L1_33": 442.0,
+    "L1_45": 244.0,
+    "L1_16": -1.0,
+    "L1_2": 144.0,
+    "L1_30": 183.0,
+    "L1_36": -317.0,
+    "L1_49": 3.0,
+    "L1_22": -52.0,
+    "L1_15": 101.0,
+    "L1_10": 20.0,
+    "L1_52": 225.0,
+    "L1_17": 238.0,
+    "L1_39": 44.0,
+    "L1_25": -104.0,
+    "L1_34": 177.0,
+    "L1_1": -48.0,
+    "L1_13": -12.0,
+    "L1_20": 108.0,
+    "L1_41": 204.0,
+    "L1_28": 127.0,
+    "L1_4": 122.0,
+    "L1_19": 15.0,
+    "L1_23": 190.0,
+    "L1_24": 95.0,
+    "L1_9": 94.0,
+    "L1_3": 64.0,
+    "L1_46": 83.0,
+    "L1_27": 106.0,
+    "L1_55": 27.0,
+    "L1_6": 77.0,
+    "L1_35": 98.0,
+    "L1_18": -24.0,
+    "L1_50": 69.0,
+    "L1_51": 28.0,
+    "L1_5": 86.0,
+    "L1_12": 88.0,
+    "L1_32": 104.0,
+    "L1_7": -40.0,
+    "L1_48": 53.0,
+    "L1_38": 93.0,
+    "L1_21": 71.0,
+    "L1_11": -3.0,
+    "L1_26": 46.0,
+    "L1_44": 82.0,
+    "L1_43": -8.0,
+    "L1_31": -2.0,
+    "L1_37": 23.0,
+    "L1_8": 58.0,
+    "L1_47": 0.0,
+    "L1_53": 52.0,
+    "L1_29": 2.0,
+    "L1_42": 17.0,
+    "L1_14": -41.0,
+    "L1_40": 40.0,
+    "L1_54": 15.0
+   },
+   "choose_block_0": {
+    "L1_0": 1515.0,
+    "L1_33": -562.0,
+    "L1_45": -436.0,
+    "L1_16": 342.0,
+    "L1_2": 330.0,
+    "L1_30": 320.0,
+    "L1_36": -96.0,
+    "L1_49": 3.0,
+    "L1_22": -13.0,
+    "L1_15": -36.0,
+    "L1_10": -117.0,
+    "L1_52": 92.0,
+    "L1_17": -150.0,
+    "L1_39": 224.0,
+    "L1_25": -203.0,
+    "L1_34": 17.0,
+    "L1_1": -63.0,
+    "L1_13": 209.0,
+    "L1_20": 206.0,
+    "L1_41": -95.0,
+    "L1_28": 204.0,
+    "L1_4": -182.0,
+    "L1_19": 78.0,
+    "L1_23": -9.0,
+    "L1_24": 173.0,
+    "L1_9": 165.0,
+    "L1_3": 150.0,
+    "L1_46": 147.0,
+    "L1_27": 84.0,
+    "L1_55": -14.0,
+    "L1_6": -133.0,
+    "L1_35": 18.0,
+    "L1_18": 121.0,
+    "L1_50": 116.0,
+    "L1_51": 80.0,
+    "L1_5": 71.0,
+    "L1_12": -9.0,
+    "L1_32": -11.0,
+    "L1_7": 79.0,
+    "L1_48": -61.0,
+    "L1_38": -69.0,
+    "L1_21": 87.0,
+    "L1_11": -18.0,
+    "L1_26": 83.0,
+    "L1_44": -55.0,
+    "L1_43": 75.0,
+    "L1_31": -40.0,
+    "L1_37": 64.0,
+    "L1_8": 36.0,
+    "L1_47": 54.0,
+    "L1_53": 46.0,
+    "L1_29": 52.0,
+    "L1_42": 51.0,
+    "L1_14": -39.0,
+    "L1_40": 4.0,
+    "L1_54": 32.0
+   },
+   "choose_block_1": {
+    "L1_0": 1058.0,
+    "L1_33": 475.0,
+    "L1_45": 109.0,
+    "L1_16": 294.0,
+    "L1_2": -45.0,
+    "L1_30": 137.0,
+    "L1_36": 74.0,
+    "L1_49": 293.0,
+    "L1_22": 129.0,
+    "L1_15": 248.0,
+    "L1_10": 113.0,
+    "L1_52": 225.0,
+    "L1_17": 26.0,
+    "L1_39": -109.0,
+    "L1_25": 217.0,
+    "L1_34": 72.0,
+    "L1_1": 129.0,
+    "L1_13": 82.0,
+    "L1_20": 203.0,
+    "L1_41": 101.0,
+    "L1_28": 128.0,
+    "L1_4": 112.0,
+    "L1_19": -141.0,
+    "L1_23": -36.0,
+    "L1_24": -71.0,
+    "L1_9": 33.0,
+    "L1_3": 83.0,
+    "L1_46": 30.0,
+    "L1_27": 127.0,
+    "L1_55": 38.0,
+    "L1_6": 20.0,
+    "L1_35": 1.0,
+    "L1_18": 3.0,
+    "L1_50": 38.0,
+    "L1_51": 23.0,
+    "L1_5": 80.0,
+    "L1_12": 74.0,
+    "L1_32": -55.0,
+    "L1_7": -103.0,
+    "L1_48": 74.0,
+    "L1_38": -7.0,
+    "L1_21": 53.0,
+    "L1_11": 85.0,
+    "L1_26": 7.0,
+    "L1_44": 8.0,
+    "L1_43": 18.0,
+    "L1_31": 65.0,
+    "L1_37": 45.0,
+    "L1_8": 55.0,
+    "L1_47": -12.0,
+    "L1_53": 18.0,
+    "L1_29": 2.0,
+    "L1_42": 9.0,
+    "L1_14": -5.0,
+    "L1_40": 1.0,
+    "L1_54": 10.0
+   },
+   "choose_block_2": {
+    "L1_0": 1258.0,
+    "L1_33": 847.0,
+    "L1_45": 297.0,
+    "L1_16": -145.0,
+    "L1_2": 78.0,
+    "L1_30": 11.0,
+    "L1_36": 305.0,
+    "L1_49": 95.0,
+    "L1_22": 178.0,
+    "L1_15": 192.0,
+    "L1_10": 247.0,
+    "L1_52": -4.0,
+    "L1_17": -51.0,
+    "L1_39": -61.0,
+    "L1_25": -47.0,
+    "L1_34": 16.0,
+    "L1_1": 158.0,
+    "L1_13": -64.0,
+    "L1_20": -21.0,
+    "L1_41": -11.0,
+    "L1_28": -91.0,
+    "L1_4": 154.0,
+    "L1_19": -3.0,
+    "L1_23": -7.0,
+    "L1_24": -54.0,
+    "L1_9": -59.0,
+    "L1_3": -133.0,
+    "L1_46": 26.0,
+    "L1_27": 137.0,
+    "L1_55": 133.0,
+    "L1_6": -30.0,
+    "L1_35": 123.0,
+    "L1_18": -27.0,
+    "L1_50": 84.0,
+    "L1_51": 114.0,
+    "L1_5": 107.0,
+    "L1_12": 40.0,
+    "L1_32": -30.0,
+    "L1_7": 10.0,
+    "L1_48": 10.0,
+    "L1_38": 31.0,
+    "L1_21": 88.0,
+    "L1_11": -25.0,
+    "L1_26": 19.0,
+    "L1_44": -53.0,
+    "L1_43": 81.0,
+    "L1_31": 22.0,
+    "L1_37": -41.0,
+    "L1_8": 58.0,
+    "L1_47": -26.0,
+    "L1_53": 19.0,
+    "L1_29": -18.0,
+    "L1_42": 34.0,
+    "L1_14": 39.0,
+    "L1_40": 11.0,
+    "L1_54": 9.0
+   },
+   "choose_block_3": {
+    "L1_0": 2047.0,
+    "L1_33": -743.0,
+    "L1_45": -140.0,
+    "L1_16": 107.0,
+    "L1_2": -43.0,
+    "L1_30": 87.0,
+    "L1_36": -50.0,
+    "L1_49": 301.0,
+    "L1_22": 275.0,
+    "L1_15": 185.0,
+    "L1_10": 92.0,
+    "L1_52": 246.0,
+    "L1_17": -69.0,
+    "L1_39": -133.0,
+    "L1_25": 205.0,
+    "L1_34": 217.0,
+    "L1_1": -215.0,
+    "L1_13": -89.0,
+    "L1_20": 168.0,
+    "L1_41": -1.0,
+    "L1_28": 174.0,
+    "L1_4": 195.0,
+    "L1_19": 193.0,
+    "L1_23": -88.0,
+    "L1_24": 20.0,
+    "L1_9": -71.0,
+    "L1_3": 56.0,
+    "L1_46": 143.0,
+    "L1_27": 94.0,
+    "L1_55": 39.0,
+    "L1_6": 42.0,
+    "L1_35": 25.0,
+    "L1_18": -77.0,
+    "L1_50": 48.0,
+    "L1_51": 105.0,
+    "L1_5": 92.0,
+    "L1_12": 106.0,
+    "L1_32": 76.0,
+    "L1_7": 43.0,
+    "L1_48": 97.0,
+    "L1_38": -11.0,
+    "L1_21": 5.0,
+    "L1_11": 75.0,
+    "L1_26": 13.0,
+    "L1_44": 28.0,
+    "L1_43": 39.0,
+    "L1_31": 48.0,
+    "L1_37": 62.0,
+    "L1_8": 26.0,
+    "L1_47": 3.0,
+    "L1_53": 27.0,
+    "L1_29": 32.0,
+    "L1_42": 27.0,
+    "L1_14": 1.0,
+    "L1_40": 8.0,
+    "L1_54": -14.0
+   }
+  }
+ },
+ "training_dataset": "64_64::blocksworld_ca_4_3::reg",
+ "training_metadata": {
+  "run_id": "blocksworld_ca_4_3__64_64__s2020__predicates__64__mse",
+  "instance": "blocksworld_ca_4_3",
+  "teacher": "64_64",
+  "seed": 2020,
+  "data_seed": 2020,
+  "binarization": "predicates",
+  "size": 64,
+  "loss": "mse",
+  "kl_temperature": null,
+  "arm": "A12",
+  "quant_bits": 12,
+  "quant_scale": 0.016698821090638607
+ }
+}

@@ -1,0 +1,994 @@
+{
+ "atoms": {
+  "type": "predicates",
+  "len": 44,
+  "content": [
+   "goal:location_load_0 eq 0",
+   "goal:location_load_1 eq 0",
+   "goal:location_load_2 eq 0",
+   "goal:location_load_3 eq 0",
+   "goal:location_load_4 eq 0",
+   "goal:location_load_5 eq 0",
+   "goal:location_load_6 eq 0",
+   "goal:location_load_7 eq 10",
+   "guard:truck_0 eq 0",
+   "guard:truck_0 eq 1",
+   "guard:truck_0 eq 2",
+   "guard:truck_0 eq 3",
+   "guard:truck_0 eq 4",
+   "guard:truck_0 eq 5",
+   "guard:truck_0 eq 6",
+   "goal+guard:truck_0 eq 7",
+   "guard:truck_vel_0 eq -3",
+   "guard:truck_vel_0 eq 0",
+   "guard:truck_vel_0 eq 3",
+   "guard:location_load_0 geq 1",
+   "guard:location_load_1 geq 1",
+   "guard:location_load_2 geq 1",
+   "guard:location_load_3 geq 1",
+   "guard:location_load_4 geq 1",
+   "guard:location_load_5 geq 1",
+   "guard:location_load_6 geq 1",
+   "guard:location_load_7 geq 1",
+   "guard:truck_load_0 geq 1",
+   "guard:truck_vel_0 geq -3",
+   "guard:truck_vel_0 geq -2",
+   "guard:truck_vel_0 geq -1",
+   "guard:truck_vel_0 geq 0",
+   "guard:truck_vel_0 geq 1",
+   "guard:truck_vel_0 geq 2",
+   "guard:truck_vel_0 geq 3",
+   "guard:truck_load_0 leq 0",
+   "guard:truck_load_0 leq 9",
+   "guard:truck_vel_0 leq -3",
+   "guard:truck_vel_0 leq -2",
+   "guard:truck_vel_0 leq -1",
+   "guard:truck_vel_0 leq 0",
+   "guard:truck_vel_0 leq 1",
+   "guard:truck_vel_0 leq 2",
+   "guard:truck_vel_0 leq 3"
+  ]
+ },
+ "rules": {
+  "L1_0": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_1 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 geq 0",
+    "guard:truck_load_0 leq 9"
+   ]
+  },
+  "L1_1": {
+   "AND": [
+    "goal:location_load_4 eq 0",
+    "goal:location_load_5 eq 0",
+    "guard:truck_0 eq 5",
+    "guard:location_load_6 geq 1",
+    "guard:truck_vel_0 geq 1",
+    "guard:truck_load_0 leq 9"
+   ]
+  },
+  "L1_2": {
+   "AND": [
+    "goal:location_load_1 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal:location_load_4 eq 0",
+    "guard:truck_0 eq 0",
+    "guard:truck_vel_0 eq 0",
+    "guard:truck_vel_0 geq -1"
+   ]
+  },
+  "L1_3": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_1 eq 0",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_4": {
+   "AND": [
+    "goal:location_load_2 eq 0",
+    "goal:location_load_3 eq 0",
+    "guard:truck_vel_0 geq 0",
+    "guard:truck_vel_0 geq 1",
+    "guard:truck_load_0 leq 9"
+   ]
+  },
+  "L1_5": {
+   "AND": [
+    "goal:location_load_2 eq 0",
+    "goal:location_load_3 eq 0",
+    "guard:truck_0 eq 4",
+    "guard:truck_vel_0 geq 0",
+    "guard:truck_vel_0 leq 1"
+   ]
+  },
+  "L1_6": {
+   "AND": [
+    "goal:location_load_2 eq 0",
+    "guard:location_load_1 geq 1",
+    "guard:truck_vel_0 geq -1",
+    "guard:truck_vel_0 geq 0",
+    "guard:truck_vel_0 leq 1",
+    "guard:truck_vel_0 leq 2"
+   ]
+  },
+  "L1_7": {
+   "AND": [
+    "guard:truck_0 eq 0",
+    "guard:truck_vel_0 eq 0"
+   ]
+  },
+  "L1_8": {
+   "AND": [
+    "goal:location_load_5 eq 0",
+    "goal:location_load_6 eq 0",
+    "guard:truck_load_0 geq 1",
+    "guard:truck_vel_0 geq -1",
+    "guard:truck_vel_0 geq 1"
+   ]
+  },
+  "L1_9": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_1 eq 0",
+    "goal:location_load_2 eq 0",
+    "goal:location_load_5 eq 0",
+    "goal:location_load_6 eq 0",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_10": {
+   "AND": [
+    "goal:location_load_2 eq 0",
+    "guard:location_load_0 geq 1",
+    "guard:truck_vel_0 geq -2",
+    "guard:truck_load_0 leq 9",
+    "guard:truck_vel_0 leq 1"
+   ]
+  },
+  "L1_11": {
+   "AND": [
+    "goal:location_load_1 eq 0",
+    "goal:location_load_2 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal:location_load_4 eq 0",
+    "goal:location_load_5 eq 0",
+    "guard:truck_vel_0 leq 1"
+   ]
+  },
+  "L1_12": {
+   "AND": [
+    "guard:location_load_0 geq 1",
+    "guard:truck_vel_0 geq -1",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_13": {
+   "AND": [
+    "goal:location_load_2 eq 0",
+    "goal:location_load_5 eq 0",
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 geq 0"
+   ]
+  },
+  "L1_14": {
+   "AND": [
+    "goal:location_load_1 eq 0",
+    "guard:truck_0 eq 6",
+    "guard:truck_vel_0 geq -1",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_15": {
+   "AND": [
+    "guard:truck_vel_0 geq 0",
+    "guard:truck_load_0 leq 9"
+   ]
+  },
+  "L1_16": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal:location_load_4 eq 0",
+    "guard:truck_0 eq 6",
+    "guard:truck_vel_0 geq -2",
+    "guard:truck_vel_0 leq 1"
+   ]
+  },
+  "L1_17": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal:location_load_5 eq 0",
+    "guard:truck_vel_0 geq 1"
+   ]
+  },
+  "L1_18": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_2 eq 0",
+    "guard:location_load_1 geq 1",
+    "guard:truck_vel_0 leq 0",
+    "guard:truck_vel_0 leq 1"
+   ]
+  },
+  "L1_19": {
+   "AND": [
+    "goal:location_load_3 eq 0",
+    "guard:truck_0 eq 0",
+    "guard:truck_load_0 geq 1",
+    "guard:truck_vel_0 geq -2"
+   ]
+  },
+  "L1_20": {
+   "AND": [
+    "goal:location_load_4 eq 0",
+    "guard:truck_0 eq 6",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_21": {
+   "AND": [
+    "goal:location_load_4 eq 0",
+    "goal:location_load_5 eq 0",
+    "guard:truck_0 eq 4",
+    "guard:truck_load_0 geq 1",
+    "guard:truck_vel_0 geq 0",
+    "guard:truck_vel_0 leq 2"
+   ]
+  },
+  "L1_22": {
+   "AND": [
+    "goal:location_load_1 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal:location_load_4 eq 0",
+    "guard:truck_vel_0 geq -1",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_23": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_1 eq 0",
+    "guard:truck_0 eq 0",
+    "guard:truck_vel_0 geq -2",
+    "guard:truck_vel_0 geq 1"
+   ]
+  },
+  "L1_24": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_6 eq 0",
+    "guard:truck_0 eq 6",
+    "guard:truck_vel_0 geq 0",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_25": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_1 eq 0",
+    "goal:location_load_2 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal:location_load_4 eq 0",
+    "guard:truck_vel_0 leq 1",
+    "guard:truck_vel_0 leq 2"
+   ]
+  },
+  "L1_26": {
+   "AND": [
+    "goal:location_load_2 eq 0",
+    "guard:truck_0 eq 0",
+    "guard:truck_vel_0 geq -2",
+    "guard:truck_load_0 leq 9",
+    "guard:truck_vel_0 leq 2"
+   ]
+  },
+  "L1_27": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_1 eq 0",
+    "goal:location_load_2 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal:location_load_4 eq 0",
+    "goal:location_load_5 eq 0",
+    "guard:location_load_6 geq 1"
+   ]
+  },
+  "L1_28": {
+   "AND": [
+    "goal:location_load_3 eq 0",
+    "goal:location_load_4 eq 0",
+    "goal:location_load_5 eq 0",
+    "goal:location_load_6 eq 0",
+    "guard:truck_0 eq 4",
+    "guard:truck_vel_0 geq 0",
+    "guard:truck_vel_0 leq 2"
+   ]
+  },
+  "L1_29": {
+   "AND": [
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_load_0 geq 1",
+    "guard:truck_vel_0 geq -1",
+    "guard:truck_vel_0 geq 0"
+   ]
+  },
+  "L1_30": {
+   "AND": [
+    "goal:location_load_0 eq 0",
+    "goal:location_load_2 eq 0",
+    "goal:location_load_3 eq 0",
+    "goal:location_load_4 eq 0",
+    "guard:truck_vel_0 geq -2",
+    "guard:truck_vel_0 leq 0",
+    "guard:truck_vel_0 leq 2"
+   ]
+  },
+  "L1_31": {
+   "OR": [
+    "guard:truck_0 eq 6",
+    "guard:truck_vel_0 geq 2",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_32": {
+   "OR": [
+    "guard:truck_0 eq 0",
+    "guard:truck_0 eq 6",
+    "guard:truck_vel_0 eq 3",
+    "guard:location_load_5 geq 1",
+    "guard:location_load_6 geq 1",
+    "guard:location_load_7 geq 1",
+    "guard:truck_vel_0 geq 3",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_33": {
+   "OR": [
+    "goal:location_load_7 eq 10",
+    "guard:location_load_5 geq 1",
+    "guard:truck_load_0 leq 0",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_34": {
+   "OR": [
+    "goal:location_load_7 eq 10",
+    "guard:truck_0 eq 4",
+    "guard:truck_0 eq 5",
+    "guard:truck_0 eq 6",
+    "goal+guard:truck_0 eq 7",
+    "guard:location_load_3 geq 1",
+    "guard:truck_vel_0 geq 1",
+    "guard:truck_vel_0 geq 2"
+   ]
+  },
+  "L1_35": {
+   "OR": [
+    "guard:truck_vel_0 geq 2"
+   ]
+  },
+  "L1_36": {
+   "OR": [
+    "guard:truck_0 eq 6",
+    "guard:truck_vel_0 eq 0",
+    "guard:location_load_2 geq 1",
+    "guard:location_load_5 geq 1",
+    "guard:truck_vel_0 leq -2",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_37": {
+   "OR": [
+    "guard:truck_0 eq 0",
+    "guard:truck_0 eq 1",
+    "guard:truck_0 eq 2",
+    "guard:location_load_7 geq 1",
+    "guard:truck_vel_0 leq -3",
+    "guard:truck_vel_0 leq -1"
+   ]
+  },
+  "L1_38": {
+   "OR": [
+    "guard:truck_0 eq 5",
+    "guard:truck_0 eq 6",
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 eq 0",
+    "guard:truck_vel_0 eq 3",
+    "guard:truck_vel_0 geq 3",
+    "guard:truck_vel_0 leq -1",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_39": {
+   "OR": [
+    "guard:truck_0 eq 0",
+    "guard:truck_0 eq 1",
+    "guard:truck_0 eq 3",
+    "guard:location_load_2 geq 1"
+   ]
+  },
+  "L1_40": {
+   "OR": [
+    "goal:location_load_7 eq 10",
+    "guard:truck_0 eq 4",
+    "guard:truck_0 eq 5",
+    "guard:truck_0 eq 6",
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 eq -3",
+    "guard:truck_vel_0 eq 3",
+    "guard:location_load_2 geq 1",
+    "guard:location_load_3 geq 1",
+    "guard:truck_vel_0 leq -3"
+   ]
+  },
+  "L1_41": {
+   "OR": [
+    "guard:truck_0 eq 4",
+    "guard:truck_0 eq 5",
+    "guard:location_load_7 geq 1",
+    "guard:truck_vel_0 geq 3",
+    "guard:truck_vel_0 leq -1"
+   ]
+  },
+  "L1_42": {
+   "OR": [
+    "guard:truck_0 eq 1",
+    "guard:truck_vel_0 eq 3",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_43": {
+   "OR": [
+    "guard:truck_0 eq 0",
+    "guard:truck_0 eq 1",
+    "guard:truck_0 eq 2",
+    "guard:location_load_0 geq 1",
+    "guard:location_load_1 geq 1",
+    "guard:truck_vel_0 leq -3"
+   ]
+  },
+  "L1_44": {
+   "OR": [
+    "guard:truck_0 eq 0",
+    "guard:truck_vel_0 leq -2",
+    "guard:truck_vel_0 leq -1"
+   ]
+  },
+  "L1_45": {
+   "OR": [
+    "guard:truck_0 eq 6",
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 eq 3",
+    "guard:truck_vel_0 geq 3",
+    "guard:truck_vel_0 leq -2",
+    "guard:truck_vel_0 leq -1"
+   ]
+  },
+  "L1_46": {
+   "OR": [
+    "guard:truck_0 eq 6",
+    "goal+guard:truck_0 eq 7",
+    "guard:location_load_0 geq 1",
+    "guard:location_load_1 geq 1",
+    "guard:location_load_3 geq 1",
+    "guard:truck_vel_0 geq 2"
+   ]
+  },
+  "L1_47": {
+   "OR": [
+    "guard:truck_0 eq 0",
+    "guard:truck_0 eq 1",
+    "guard:truck_0 eq 2",
+    "guard:truck_vel_0 eq 0",
+    "guard:location_load_1 geq 1",
+    "guard:location_load_2 geq 1",
+    "guard:truck_vel_0 leq 0"
+   ]
+  },
+  "L1_48": {
+   "OR": [
+    "guard:truck_0 eq 6",
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 geq 1",
+    "guard:truck_vel_0 geq 2"
+   ]
+  },
+  "L1_49": {
+   "OR": [
+    "guard:truck_0 eq 0",
+    "guard:truck_0 eq 1",
+    "guard:truck_0 eq 2",
+    "guard:truck_0 eq 3",
+    "guard:location_load_0 geq 1",
+    "guard:location_load_1 geq 1",
+    "guard:truck_vel_0 leq -3",
+    "guard:truck_vel_0 leq -1"
+   ]
+  },
+  "L1_50": {
+   "OR": [
+    "goal:location_load_7 eq 10",
+    "guard:truck_0 eq 6",
+    "goal+guard:truck_0 eq 7",
+    "guard:location_load_2 geq 1",
+    "guard:location_load_7 geq 1"
+   ]
+  },
+  "L1_51": {
+   "OR": [
+    "goal:location_load_7 eq 10",
+    "guard:truck_0 eq 3",
+    "guard:truck_0 eq 4",
+    "guard:truck_0 eq 5",
+    "guard:location_load_2 geq 1",
+    "guard:location_load_3 geq 1",
+    "guard:truck_vel_0 geq 2",
+    "guard:truck_vel_0 leq -3"
+   ]
+  },
+  "L1_52": {
+   "OR": [
+    "guard:truck_0 eq 1",
+    "guard:truck_vel_0 geq 1",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_53": {
+   "OR": [
+    "guard:truck_0 eq 2",
+    "guard:truck_0 eq 6",
+    "guard:location_load_0 geq 1",
+    "guard:location_load_1 geq 1",
+    "guard:location_load_2 geq 1",
+    "guard:location_load_4 geq 1",
+    "guard:truck_vel_0 geq 2"
+   ]
+  },
+  "L1_54": {
+   "OR": [
+    "guard:truck_0 eq 5",
+    "guard:truck_vel_0 geq 1",
+    "guard:truck_vel_0 geq 2"
+   ]
+  },
+  "L1_55": {
+   "OR": [
+    "guard:truck_0 eq 1",
+    "guard:truck_0 eq 2",
+    "guard:truck_0 eq 5",
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 eq -3",
+    "guard:truck_vel_0 eq 0",
+    "guard:location_load_2 geq 1",
+    "guard:location_load_3 geq 1",
+    "guard:truck_vel_0 geq 3",
+    "guard:truck_vel_0 leq -3"
+   ]
+  },
+  "L1_56": {
+   "OR": [
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 geq 1",
+    "guard:truck_vel_0 geq 3",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_57": {
+   "OR": [
+    "guard:truck_0 eq 3",
+    "guard:location_load_7 geq 1",
+    "guard:truck_vel_0 geq 2",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_58": {
+   "OR": [
+    "goal:location_load_7 eq 10",
+    "guard:truck_0 eq 5",
+    "guard:truck_0 eq 6",
+    "goal+guard:truck_0 eq 7",
+    "guard:truck_vel_0 eq 3",
+    "guard:truck_vel_0 geq 3",
+    "guard:truck_load_0 leq 0",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_59": {
+   "OR": [
+    "guard:truck_0 eq 2",
+    "guard:truck_0 eq 5",
+    "guard:truck_0 eq 6",
+    "guard:location_load_0 geq 1",
+    "guard:location_load_1 geq 1",
+    "guard:location_load_4 geq 1",
+    "guard:truck_vel_0 geq 2"
+   ]
+  },
+  "L1_60": {
+   "OR": [
+    "guard:truck_0 eq 0",
+    "guard:truck_0 eq 4",
+    "guard:truck_vel_0 eq -3",
+    "guard:location_load_0 geq 1",
+    "guard:location_load_1 geq 1",
+    "guard:truck_vel_0 geq 2"
+   ]
+  },
+  "L1_61": {
+   "OR": [
+    "guard:truck_0 eq 4",
+    "guard:truck_0 eq 5",
+    "guard:truck_0 eq 6",
+    "guard:truck_vel_0 eq 0",
+    "guard:location_load_1 geq 1",
+    "guard:location_load_2 geq 1",
+    "guard:location_load_3 geq 1",
+    "guard:location_load_4 geq 1",
+    "guard:truck_vel_0 leq -2"
+   ]
+  },
+  "L1_62": {
+   "OR": [
+    "guard:truck_0 eq 1",
+    "guard:truck_0 eq 2",
+    "guard:truck_vel_0 leq -2"
+   ]
+  }
+ },
+ "linear": {
+  "bias": {
+   "pick_up_truck_0": 327.0,
+   "drop_truck_0": -134.0,
+   "acc_truck_0": -125.0,
+   "dec_truck_0": -87.0,
+   "move_truck_0": -229.0
+  },
+  "weights": {
+   "pick_up_truck_0": {
+    "L1_13": -458.0,
+    "L1_7": 314.0,
+    "L1_31": -182.0,
+    "L1_44": -41.0,
+    "L1_20": 233.0,
+    "L1_35": 110.0,
+    "L1_23": -13.0,
+    "L1_0": 60.0,
+    "L1_29": -208.0,
+    "L1_54": -2.0,
+    "L1_1": -39.0,
+    "L1_47": 62.0,
+    "L1_52": 25.0,
+    "L1_45": -149.0,
+    "L1_48": 142.0,
+    "L1_10": -20.0,
+    "L1_18": -63.0,
+    "L1_2": 101.0,
+    "L1_62": 32.0,
+    "L1_42": 76.0,
+    "L1_14": -30.0,
+    "L1_38": -110.0,
+    "L1_50": -57.0,
+    "L1_15": -60.0,
+    "L1_12": -19.0,
+    "L1_57": 53.0,
+    "L1_61": 21.0,
+    "L1_16": -53.0,
+    "L1_60": 65.0,
+    "L1_19": 86.0,
+    "L1_46": -19.0,
+    "L1_37": 28.0,
+    "L1_41": 5.0,
+    "L1_26": -25.0,
+    "L1_36": -45.0,
+    "L1_51": 3.0,
+    "L1_11": 105.0,
+    "L1_25": 36.0,
+    "L1_49": 73.0,
+    "L1_56": -74.0,
+    "L1_21": 37.0,
+    "L1_6": -9.0,
+    "L1_8": 24.0,
+    "L1_55": 45.0,
+    "L1_43": 85.0,
+    "L1_34": -1.0,
+    "L1_3": 47.0,
+    "L1_27": 3.0,
+    "L1_39": 27.0,
+    "L1_58": -56.0,
+    "L1_9": 41.0,
+    "L1_40": -49.0,
+    "L1_22": -24.0,
+    "L1_30": 48.0,
+    "L1_28": 40.0,
+    "L1_5": -11.0,
+    "L1_53": -21.0,
+    "L1_59": -32.0,
+    "L1_32": -17.0,
+    "L1_24": -17.0,
+    "L1_4": -16.0,
+    "L1_33": -7.0,
+    "L1_17": -1.0
+   },
+   "drop_truck_0": {
+    "L1_13": -94.0,
+    "L1_7": 305.0,
+    "L1_31": 389.0,
+    "L1_44": 128.0,
+    "L1_20": -353.0,
+    "L1_35": -122.0,
+    "L1_23": 41.0,
+    "L1_0": 194.0,
+    "L1_29": 100.0,
+    "L1_54": -30.0,
+    "L1_1": 173.0,
+    "L1_47": -261.0,
+    "L1_52": 118.0,
+    "L1_45": 245.0,
+    "L1_48": -145.0,
+    "L1_10": 124.0,
+    "L1_18": 138.0,
+    "L1_2": -201.0,
+    "L1_62": 193.0,
+    "L1_42": 69.0,
+    "L1_14": -176.0,
+    "L1_38": 173.0,
+    "L1_50": -29.0,
+    "L1_15": -47.0,
+    "L1_12": -16.0,
+    "L1_57": 38.0,
+    "L1_61": 89.0,
+    "L1_16": 26.0,
+    "L1_60": -131.0,
+    "L1_19": 52.0,
+    "L1_46": 120.0,
+    "L1_37": -114.0,
+    "L1_41": 71.0,
+    "L1_26": 50.0,
+    "L1_36": 106.0,
+    "L1_51": -81.0,
+    "L1_11": -85.0,
+    "L1_25": -62.0,
+    "L1_49": -101.0,
+    "L1_56": 67.0,
+    "L1_21": -21.0,
+    "L1_6": -50.0,
+    "L1_8": 87.0,
+    "L1_55": -78.0,
+    "L1_43": -34.0,
+    "L1_34": -67.0,
+    "L1_3": -71.0,
+    "L1_27": -70.0,
+    "L1_39": 13.0,
+    "L1_58": 6.0,
+    "L1_9": 29.0,
+    "L1_40": -34.0,
+    "L1_22": -39.0,
+    "L1_30": -7.0,
+    "L1_28": 11.0,
+    "L1_5": 18.0,
+    "L1_53": -9.0,
+    "L1_59": 24.0,
+    "L1_32": 29.0,
+    "L1_24": -28.0,
+    "L1_4": -11.0,
+    "L1_33": 1.0,
+    "L1_17": 10.0
+   },
+   "acc_truck_0": {
+    "L1_13": -2047.0,
+    "L1_7": 202.0,
+    "L1_31": -373.0,
+    "L1_44": 265.0,
+    "L1_20": 214.0,
+    "L1_35": -334.0,
+    "L1_23": 88.0,
+    "L1_0": -78.0,
+    "L1_29": -284.0,
+    "L1_54": -282.0,
+    "L1_1": -223.0,
+    "L1_47": 237.0,
+    "L1_52": -9.0,
+    "L1_45": -104.0,
+    "L1_48": -150.0,
+    "L1_10": -57.0,
+    "L1_18": 0.0,
+    "L1_2": -98.0,
+    "L1_62": 128.0,
+    "L1_42": 177.0,
+    "L1_14": -3.0,
+    "L1_38": -43.0,
+    "L1_50": -62.0,
+    "L1_15": -65.0,
+    "L1_12": -34.0,
+    "L1_57": 10.0,
+    "L1_61": -144.0,
+    "L1_16": 140.0,
+    "L1_60": -37.0,
+    "L1_19": 130.0,
+    "L1_46": -18.0,
+    "L1_37": 94.0,
+    "L1_41": 1.0,
+    "L1_26": 7.0,
+    "L1_36": -81.0,
+    "L1_51": 27.0,
+    "L1_11": 59.0,
+    "L1_25": 102.0,
+    "L1_49": 49.0,
+    "L1_56": -99.0,
+    "L1_21": 11.0,
+    "L1_6": -10.0,
+    "L1_8": -83.0,
+    "L1_55": 7.0,
+    "L1_43": -75.0,
+    "L1_34": 16.0,
+    "L1_3": 26.0,
+    "L1_27": 54.0,
+    "L1_39": 64.0,
+    "L1_58": 5.0,
+    "L1_9": 37.0,
+    "L1_40": -19.0,
+    "L1_22": -38.0,
+    "L1_30": 24.0,
+    "L1_28": 13.0,
+    "L1_5": 35.0,
+    "L1_53": -34.0,
+    "L1_59": 29.0,
+    "L1_32": 22.0,
+    "L1_24": 24.0,
+    "L1_4": 12.0,
+    "L1_33": -6.0,
+    "L1_17": -4.0
+   },
+   "dec_truck_0": {
+    "L1_13": -287.0,
+    "L1_7": -1756.0,
+    "L1_31": 343.0,
+    "L1_44": -381.0,
+    "L1_20": -317.0,
+    "L1_35": -134.0,
+    "L1_23": -304.0,
+    "L1_0": 298.0,
+    "L1_29": 99.0,
+    "L1_54": 184.0,
+    "L1_1": 281.0,
+    "L1_47": -103.0,
+    "L1_52": 35.0,
+    "L1_45": -45.0,
+    "L1_48": -46.0,
+    "L1_10": 209.0,
+    "L1_18": 46.0,
+    "L1_2": -159.0,
+    "L1_62": -146.0,
+    "L1_42": -45.0,
+    "L1_14": -115.0,
+    "L1_38": -20.0,
+    "L1_50": 171.0,
+    "L1_15": 160.0,
+    "L1_12": 159.0,
+    "L1_57": -145.0,
+    "L1_61": 68.0,
+    "L1_16": 32.0,
+    "L1_60": 62.0,
+    "L1_19": 123.0,
+    "L1_46": 68.0,
+    "L1_37": -92.0,
+    "L1_41": -109.0,
+    "L1_26": 28.0,
+    "L1_36": -24.0,
+    "L1_51": 1.0,
+    "L1_11": -54.0,
+    "L1_25": -102.0,
+    "L1_49": 48.0,
+    "L1_56": 22.0,
+    "L1_21": -96.0,
+    "L1_6": 92.0,
+    "L1_8": -9.0,
+    "L1_55": -51.0,
+    "L1_43": 36.0,
+    "L1_34": 5.0,
+    "L1_3": -44.0,
+    "L1_27": -12.0,
+    "L1_39": 4.0,
+    "L1_58": 17.0,
+    "L1_9": -8.0,
+    "L1_40": 17.0,
+    "L1_22": -31.0,
+    "L1_30": -45.0,
+    "L1_28": 0.0,
+    "L1_5": -37.0,
+    "L1_53": 24.0,
+    "L1_59": 21.0,
+    "L1_32": -22.0,
+    "L1_24": -20.0,
+    "L1_4": 8.0,
+    "L1_33": 11.0,
+    "L1_17": 0.0
+   },
+   "move_truck_0": {
+    "L1_13": -334.0,
+    "L1_7": -1052.0,
+    "L1_31": -277.0,
+    "L1_44": -189.0,
+    "L1_20": 330.0,
+    "L1_35": -89.0,
+    "L1_23": 63.0,
+    "L1_0": -152.0,
+    "L1_29": -26.0,
+    "L1_54": -17.0,
+    "L1_1": -269.0,
+    "L1_47": 69.0,
+    "L1_52": -253.0,
+    "L1_45": -65.0,
+    "L1_48": 211.0,
+    "L1_10": -192.0,
+    "L1_18": -208.0,
+    "L1_2": -130.0,
+    "L1_62": -137.0,
+    "L1_42": 99.0,
+    "L1_14": -14.0,
+    "L1_38": -94.0,
+    "L1_50": -25.0,
+    "L1_15": 56.0,
+    "L1_12": -140.0,
+    "L1_57": 2.0,
+    "L1_61": 1.0,
+    "L1_16": 18.0,
+    "L1_60": -11.0,
+    "L1_19": 98.0,
+    "L1_46": -39.0,
+    "L1_37": 84.0,
+    "L1_41": 17.0,
+    "L1_26": -108.0,
+    "L1_36": -108.0,
+    "L1_51": 105.0,
+    "L1_11": 77.0,
+    "L1_25": 38.0,
+    "L1_49": 77.0,
+    "L1_56": -23.0,
+    "L1_21": 10.0,
+    "L1_6": -16.0,
+    "L1_8": 11.0,
+    "L1_55": 86.0,
+    "L1_43": 14.0,
+    "L1_34": 75.0,
+    "L1_3": 73.0,
+    "L1_27": -67.0,
+    "L1_39": 5.0,
+    "L1_58": 19.0,
+    "L1_9": 56.0,
+    "L1_40": 53.0,
+    "L1_22": -49.0,
+    "L1_30": -5.0,
+    "L1_28": 4.0,
+    "L1_5": 14.0,
+    "L1_53": -33.0,
+    "L1_59": -6.0,
+    "L1_32": -3.0,
+    "L1_24": -18.0,
+    "L1_4": 10.0,
+    "L1_33": -5.0,
+    "L1_17": -4.0
+   }
+  }
+ },
+ "training_dataset": "32_32::twl_icy-fixed_nop_10_8::reg",
+ "training_metadata": {
+  "run_id": "twl_icy-fixed_nop_10_8__32_32__s2020__predicates__32__klT5",
+  "instance": "twl_icy-fixed_nop_10_8",
+  "teacher": "32_32",
+  "seed": 2020,
+  "data_seed": 2020,
+  "binarization": "predicates",
+  "size": 32,
+  "loss": "kl",
+  "kl_temperature": 5.0,
+  "arm": "A12",
+  "quant_bits": 12,
+  "quant_scale": 0.0028397781882684406
+ }
+}
